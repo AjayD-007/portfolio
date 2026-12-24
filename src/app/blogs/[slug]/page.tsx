@@ -34,7 +34,7 @@ export async function generateMetadata(
       authors: ['Ajay Dharmaraj'],
       images: [
         {
-          url: article.social_image || article.cover_image || 'https://ajay-dharmaraj.vercel.app/og-image.png',
+          url: article.social_image || article.cover_image || 'https://ajay-dharmaraj.vercel.app/icon-512.png',
         },
       ],
     },
@@ -42,7 +42,7 @@ export async function generateMetadata(
       card: 'summary_large_image',
       title: article.title,
       description: article.description,
-      images: [article.social_image || article.cover_image || 'https://ajay-dharmaraj.vercel.app/og-image.png'],
+      images: [article.social_image || article.cover_image || 'https://ajay-dharmaraj.vercel.app/icon-512.png'],
     },
   };
 }

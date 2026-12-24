@@ -43,7 +43,7 @@ export function Header() {
         <Card variant="nav">
           <div className="flex items-center gap-4 md:gap-8">
             <Link href="/" className="block">
-              <Image src="/logo.png" alt="AD Logo" width={40} height={40} className="rounded-lg" priority />
+              <Image src="/icon-192.png" alt="AD Logo" width={40} height={40} className="rounded-lg" priority />
             </Link>
             <nav className="flex items-center gap-3 md:gap-6">
               {navLinks.map((link) => (

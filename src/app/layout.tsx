@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   authors: [{ name: resumeData.title }],
   creator: resumeData.title,
   icons: {
-    icon: '/logo.png',
-    apple: '/logo.png',
+    icon: '/icon-192.png',
+    apple: '/icon-192.png',
   },
   openGraph: {
     title: `${resumeData.title} | ${resumeData.subtitle}`,
