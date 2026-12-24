@@ -9,7 +9,7 @@ export interface HeadingProps extends React.HTMLAttributes<HTMLHeadingElement> {
 export const Heading = ({ level = 2, variant = "card", className = "", children, ...props }: HeadingProps) => {
   const Tag = `h${level}` as any;
   const variantClasses = {
-    "hero": "text-5xl sm:text-6xl lg:text-7xl xl:text-8xl 2xl:text-9xl font-black tracking-tighter uppercase leading-none drop-shadow-md mb-4 text-center md:text-left w-full",
+    "hero": "text-[length:min(11vw,3rem)] sm:text-6xl lg:text-7xl xl:text-8xl 2xl:text-9xl font-black tracking-tighter uppercase leading-none drop-shadow-md mb-4 text-center md:text-left w-full",
     "section": "text-4xl md:text-6xl font-black drop-shadow-sm mb-4 md:mb-8 text-center md:text-left w-full",
     "section-card": "text-4xl md:text-6xl font-black drop-shadow-sm mb-4 md:mb-8 text-center w-full",
     "card": "text-2xl md:text-3xl font-bold mb-3 md:mb-4",

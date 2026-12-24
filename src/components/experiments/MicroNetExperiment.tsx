@@ -97,18 +97,34 @@ export function MicroNetExperiment() {
     setSandboxText(text.slice(idx, idx + ctxWin));
   }, [text]);
 
-  // Handle window resize for canvas
+  const nodesRef = useRef<HTMLDivElement>(null);
+
+  // Keep the canvas and nodes fitted to the space available
   useEffect(() => {
     const handleResize = () => {
       if (containerRef.current && canvasRef.current) {
         canvasRef.current.width = containerRef.current.offsetWidth;
         canvasRef.current.height = containerRef.current.offsetHeight;
+
+        // On phones, shrink the node columns to fit below the header, and widen
+        // the box by the same factor so the layers stay spread across the screen.
+        const nodes = nodesRef.current;
+        if (nodes) {
+          const { offsetWidth: width, offsetHeight: height } = containerRef.current;
+          const phone = window.innerWidth < 768;
+          const tallest = Math.max(...Array.from(nodes.children, (c) => (c as HTMLElement).offsetHeight));
+          const scale = phone ? Math.min(1, (height - 96) / (tallest + 80)) : 1;
+          Object.assign(nodes.style, phone
+            ? { top: '96px', right: 'auto', bottom: 'auto', width: `${width / scale}px`, height: `${(height - 96) / scale}px`, transformOrigin: '0 0', transform: `scale(${scale})` }
+            : { top: '', right: '', bottom: '', width: '', height: '', transformOrigin: '', transform: '' });
+        }
         drawNetwork(false);
       }
     };
-    window.addEventListener('resize', handleResize);
+    const observer = new ResizeObserver(handleResize);
+    if (containerRef.current) observer.observe(containerRef.current);
     handleResize();
-    return () => window.removeEventListener('resize', handleResize);
+    return () => observer.disconnect();
   }, [networkStats]);
 
   useEffect(() => {
@@ -692,7 +708,7 @@ export function MicroNetExperiment() {
       >
         {/* SLOW MO OVERLAY */}
         {slowMoState.phase !== 'idle' && (
-           <div className="absolute top-24 md:top-32 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2 animate-in slide-in-from-top-4">
+           <div className="absolute top-24 md:top-32 left-1/2 -translate-x-1/2 w-[92%] md:w-auto z-50 flex flex-col items-center gap-2 animate-in slide-in-from-top-4">
              <div className="bg-[var(--bg-surface-elevated)] backdrop-blur-md text-[var(--text-main)] border border-[var(--border-main)] rounded-full px-6 py-2 text-sm font-bold shadow-2xl flex items-center gap-3">
                {slowMoState.phase === 'forward' && (
                  <>
@@ -721,7 +737,7 @@ export function MicroNetExperiment() {
           className="absolute inset-0 pointer-events-none z-10 opacity-90 transition-opacity duration-300"
         />
         
-        <div className="absolute inset-0 flex items-center justify-evenly pointer-events-none pb-20 md:pr-80">
+        <div ref={nodesRef} className="absolute inset-0 flex items-center justify-evenly pointer-events-none md:pb-20 md:pr-80">
             {/* Input Layer */}
             <div className="relative z-20 flex flex-col justify-center gap-1.5 w-8">
               {Array.from({ length: networkStats.input }).map((_, i) => (

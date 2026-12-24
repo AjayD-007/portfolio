@@ -153,7 +153,7 @@ export function LibraryClient({ books, movies }: { books: Book[], movies: Movie[
         
         {/* Main Tabs and Search */}
         <div className="mt-6 md:mt-8 flex flex-col sm:flex-row gap-4 items-start sm:items-center">
-          <div className="flex gap-2 bg-[var(--bg-surface-elevated)] p-1 rounded-xl border border-[var(--border-subtle)]">
+          <div className="flex w-full sm:w-auto overflow-x-auto gap-1 sm:gap-2 [&>button]:flex-1 max-sm:[&>button]:!px-1 bg-[var(--bg-surface-elevated)] p-1 rounded-xl border border-[var(--border-subtle)]">
             <Button 
               variant={activeTab === "dashboard" ? "primary" : "ghost"} 
               size="sm" 

@@ -891,7 +891,7 @@ export function EquationEvolution() {
 
         {/* Empty state */}
         {!isEvolving && generation === 0 && (
-          <div className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none pr-80">
+          <div className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none px-4 md:pl-0 md:pr-80">
             <div className="text-center space-y-2 opacity-40">
               <FlaskConical className="w-12 h-12 mx-auto text-[var(--text-muted)]" />
               <Text variant="muted">
@@ -902,7 +902,7 @@ export function EquationEvolution() {
         )}
         
         {/* Extrapolate toggle */}
-        <div className="absolute bottom-8 left-8 z-10 flex gap-2">
+        <div className="absolute bottom-2 left-2 md:bottom-8 md:left-8 z-10 flex gap-2">
           <Button
             variant={isExtrapolating ? "primary" : "nav"}
             size="sm"

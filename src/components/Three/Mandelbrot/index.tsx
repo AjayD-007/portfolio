@@ -300,81 +300,83 @@ export function MandelbrotExplorer() {
     const el = containerRef.current;
     if (!el) return;
 
-    const onWheel = (e: WheelEvent) => {
-      e.preventDefault();
+    // Zoom by `factor`, keeping the point under (clientX, clientY) in place.
+    const zoomAt = (clientX: number, clientY: number, factor: number) => {
       const rect = el.getBoundingClientRect();
-      mouseRef.current = { x: e.clientX, y: e.clientY };
-      const clientXInside = e.clientX - rect.left;
-      const clientYInside = e.clientY - rect.top;
-      
-      const nx = clientXInside / rect.width;
-      const ny = 1 - (clientYInside / rect.height); // WebGL Y-up
+      const nx = (clientX - rect.left) / rect.width;
+      const ny = 1 - (clientY - rect.top) / rect.height; // WebGL Y-up
       const asp = rect.width / rect.height;
-
-      // Current exact center
-      const currentCx = cxRef.current;
-      const currentCy = cyRef.current;
       const currentZoom = zoomRef.current;
 
-      // Mouse position in world space
-      const offsetX = new Decimal(nx - 0.5).times(asp).div(currentZoom);
-      const offsetY = new Decimal(ny - 0.5).div(currentZoom);
-      const mouseWorldX = currentCx.plus(offsetX);
-      const mouseWorldY = currentCy.plus(offsetY);
+      // Point in world space before zooming
+      const worldX = cxRef.current.plus(new Decimal(nx - 0.5).times(asp).div(currentZoom));
+      const worldY = cyRef.current.plus(new Decimal(ny - 0.5).div(currentZoom));
 
-      // New zoom
-      const factor = new Decimal(e.deltaY > 0 ? 1 / 1.15 : 1.15);
       let newZoom = currentZoom.times(factor);
       if (newZoom.lt(0.1)) newZoom = new Decimal(0.1);
-
       zoomRef.current = newZoom;
 
-      // Shift center so mouse stays at same point
-      const newOffsetX = new Decimal(nx - 0.5).times(asp).div(newZoom);
-      const newOffsetY = new Decimal(ny - 0.5).div(newZoom);
-      const finalCx = mouseWorldX.minus(newOffsetX);
-      const finalCy = mouseWorldY.minus(newOffsetY);
-
-      cxRef.current = finalCx;
-      cyRef.current = finalCy;
-
+      cxRef.current = worldX.minus(new Decimal(nx - 0.5).times(asp).div(newZoom));
+      cyRef.current = worldY.minus(new Decimal(ny - 0.5).div(newZoom));
       setZoomUI(newZoom);
     };
 
-    let dragging = false, lx = 0, ly = 0;
+    const panBy = (px: number, py: number) => {
+      const rect = el.getBoundingClientRect();
+      const asp = rect.width / rect.height;
+      cxRef.current = cxRef.current.minus(new Decimal(px).div(rect.width).times(asp).div(zoomRef.current));
+      cyRef.current = cyRef.current.plus(new Decimal(py).div(rect.height).div(zoomRef.current));
+    };
+
+    const onWheel = (e: WheelEvent) => {
+      e.preventDefault();
+      mouseRef.current = { x: e.clientX, y: e.clientY };
+      zoomAt(e.clientX, e.clientY, e.deltaY > 0 ? 1 / 1.15 : 1.15);
+    };
+
+    // One pointer drags; two pointers pinch to zoom.
+    const pointers = new Map<number, { x: number; y: number }>();
 
     const onPointerDown = (e: PointerEvent) => {
-      dragging = true; lx = e.clientX; ly = e.clientY;
+      pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       mouseRef.current = { x: e.clientX, y: e.clientY };
       el.setPointerCapture(e.pointerId);
     };
     const onPointerMove = (e: PointerEvent) => {
       mouseRef.current = { x: e.clientX, y: e.clientY };
-      if (!dragging) return;
-      const rect = el.getBoundingClientRect();
-      const asp = rect.width / rect.height;
-      
-      const dx = new Decimal(e.clientX - lx).div(rect.width).times(asp).div(zoomRef.current);
-      const dy = new Decimal(e.clientY - ly).div(rect.height).div(zoomRef.current);
+      const last = pointers.get(e.pointerId);
+      if (!last) return;
+      const next = { x: e.clientX, y: e.clientY };
 
-      cxRef.current = cxRef.current.minus(dx);
-      cyRef.current = cyRef.current.plus(dy);
-
-      lx = e.clientX; ly = e.clientY;
+      if (pointers.size === 1) {
+        panBy(next.x - last.x, next.y - last.y);
+      } else if (pointers.size === 2) {
+        const other = [...pointers].find(([id]) => id !== e.pointerId)![1];
+        const before = Math.hypot(last.x - other.x, last.y - other.y);
+        const after = Math.hypot(next.x - other.x, next.y - other.y);
+        // Follow the midpoint, then zoom around it.
+        panBy((next.x - last.x) / 2, (next.y - last.y) / 2);
+        if (before > 0 && after > 0) {
+          zoomAt((next.x + other.x) / 2, (next.y + other.y) / 2, after / before);
+        }
+      }
+      pointers.set(e.pointerId, next);
     };
-    const onPointerUp = () => { dragging = false; };
+    const onPointerUp = (e: PointerEvent) => { pointers.delete(e.pointerId); };
 
     el.addEventListener("wheel",        onWheel,       { passive: false });
     el.addEventListener("pointerdown",  onPointerDown);
     el.addEventListener("pointermove",  onPointerMove);
     el.addEventListener("pointerup",    onPointerUp);
     el.addEventListener("pointerleave", onPointerUp);
+    el.addEventListener("pointercancel", onPointerUp);
     return () => {
       el.removeEventListener("wheel",        onWheel);
       el.removeEventListener("pointerdown",  onPointerDown);
       el.removeEventListener("pointermove",  onPointerMove);
       el.removeEventListener("pointerup",    onPointerUp);
       el.removeEventListener("pointerleave", onPointerUp);
+      el.removeEventListener("pointercancel", onPointerUp);
     };
   }, []);
 
