@@ -6,6 +6,7 @@ import { Card } from "@/components/ui/Card";
 export default function RevalidatePage() {
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
   const [message, setMessage] = useState("");
+  const [secret, setSecret] = useState("");
 
   const handleRevalidate = async () => {
     setStatus("loading");
@@ -14,6 +15,7 @@ export default function RevalidatePage() {
       // Calls the internal API route we created to trigger Next.js On-Demand Revalidation
       const res = await fetch("/api/revalidate", {
         method: "POST",
+        headers: { "x-revalidate-secret": secret },
       });
       const data = await res.json();
       
@@ -49,6 +51,15 @@ export default function RevalidatePage() {
         <p className="text-gray-800 dark:text-gray-300 font-medium mb-8 leading-relaxed">
           If you just published a post on Dev.to and want it to appear <b>immediately</b> without waiting for the 1-hour background refresh or rebuilding your application, click the button below. This will trigger Next.js to purge the cached HTML and regenerate it.
         </p>
+
+        <input
+          type="password"
+          value={secret}
+          onChange={(e) => setSecret(e.target.value)}
+          placeholder="Secret"
+          aria-label="Revalidation secret"
+          className="block w-full max-w-sm mb-4 px-4 py-3 bg-[var(--bg-surface-deep)] text-[var(--text-main)] border border-[var(--border-main)] rounded-lg focus:outline-none focus:border-[var(--accent-primary)]"
+        />
 
         <button
           onClick={handleRevalidate}

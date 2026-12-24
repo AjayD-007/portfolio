@@ -1,54 +1,46 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
+// Usage: node scripts/add-movie.js "Inception"
 const fs = require('fs');
 const path = require('path');
-const fetch = require('node-fetch');
+require('dotenv').config({ path: path.join(__dirname, '../.env.local'), quiet: true });
 
-const API_KEY = '7184ef56';
-const args = process.argv.slice(2);
-const titleArg = args.join(' ');
+const API_KEY = process.env.OMDB_API_KEY?.trim();
+const title = process.argv.slice(2).join(' ');
 
-if (!titleArg) {
+if (!title) {
   console.error("Please provide a movie title. Example: node scripts/add-movie.js 'Inception'");
   process.exit(1);
 }
-
-async function addMovie(title) {
-  try {
-    const response = await fetch(`http://www.omdbapi.com/?apikey=${API_KEY}&t=${encodeURIComponent(title)}`);
-    const data = await response.json();
-
-    if (data.Response === 'False') {
-      console.error(`Error: ${data.Error}`);
-      process.exit(1);
-    }
-
-    const newMovie = {
-      title: data.Title,
-      director: data.Director !== 'N/A' ? data.Director : data.Writer || 'Unknown',
-      type: data.Type, // movie, series, episode
-      genre: data.Genre,
-      rating: data.imdbRating,
-      review: "Watched recently.",
-      coverImageUrl: data.Poster !== 'N/A' ? data.Poster : '',
-      externalLink: `https://www.imdb.com/title/${data.imdbID}/`,
-      dateCompleted: new Date().toISOString().split('T')[0]
-    };
-
-    const filePath = path.join(__dirname, '../src/data/movies.json');
-    let movies = [];
-    if (fs.existsSync(filePath)) {
-      const fileData = fs.readFileSync(filePath, 'utf8');
-      if (fileData) {
-        movies = JSON.parse(fileData);
-      }
-    }
-
-    movies.push(newMovie);
-    fs.writeFileSync(filePath, JSON.stringify(movies, null, 2), 'utf8');
-
-    console.log(`Successfully added "${newMovie.title}" to src/data/movies.json!`);
-  } catch (error) {
-    console.error("Error fetching data:", error);
-  }
+if (!API_KEY) {
+  console.error('OMDB_API_KEY is missing. Add it to .env.local.');
+  process.exit(1);
 }
 
-addMovie(titleArg);
+async function addMovie() {
+  const response = await fetch(`https://www.omdbapi.com/?apikey=${API_KEY}&t=${encodeURIComponent(title)}`);
+  const data = await response.json();
+  if (data.Response === 'False') throw new Error(data.Error);
+
+  const filePath = path.join(__dirname, '../src/data/movies.json');
+  const movies = JSON.parse(fs.readFileSync(filePath, 'utf8'));
+
+  if (movies.some((m) => m.imdbID === data.imdbID)) {
+    console.log(`"${data.Title}" is already in the library.`);
+    return;
+  }
+
+  movies.unshift({
+    imdbID: data.imdbID,
+    rating: 0,
+    review: '',
+    dateCompleted: new Date().toISOString().split('T')[0],
+    status: 'watched',
+  });
+  fs.writeFileSync(filePath, JSON.stringify(movies, null, 2), 'utf8');
+  console.log(`Added "${data.Title}" to src/data/movies.json.`);
+}
+
+addMovie().catch((error) => {
+  console.error('Error:', error.message);
+  process.exit(1);
+});

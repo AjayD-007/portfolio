@@ -2,14 +2,14 @@ import { revalidatePath } from 'next/cache';
 import { NextRequest, NextResponse } from 'next/server';
 
 export async function POST(request: NextRequest) {
-  try {
-    // Optional: If you want to secure this route, you can require a secret token.
-    // Uncomment the lines below and set MY_SECRET_TOKEN in your .env.local file.
-    // const secret = request.nextUrl.searchParams.get('secret');
-    // if (secret !== process.env.MY_SECRET_TOKEN) {
-    //   return NextResponse.json({ message: 'Invalid token' }, { status: 401 });
-    // }
+  // Outside local development the caller must send the secret set in REVALIDATE_SECRET.
+  const secret = process.env.REVALIDATE_SECRET;
+  const isDev = process.env.NODE_ENV === 'development';
+  if (!isDev && (!secret || request.headers.get('x-revalidate-secret') !== secret)) {
+    return NextResponse.json({ message: 'Invalid secret' }, { status: 401 });
+  }
 
+  try {
     // Revalidate the main blogs list
     revalidatePath('/blogs');
     

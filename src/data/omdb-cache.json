@@ -1,1 +1,3224 @@
-{}
+{
+  "tt0083658": {
+    "Title": "Blade Runner",
+    "Director": "Ridley Scott",
+    "Writer": "Hampton Fancher, David Webb Peoples, Philip K. Dick",
+    "Type": "movie",
+    "Genre": "Action, Drama, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOWQ4YTBmNTQtMDYxMC00NGFjLTkwOGQtNzdhNmY1Nzc1MzUxXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "Language": "English, German, Cantonese, Japanese, Hungarian, Arabic, Korean"
+  },
+  "tt0434409": {
+    "Title": "V for Vendetta",
+    "Director": "James McTeigue",
+    "Writer": "Lilly Wachowski, Lana Wachowski, David Lloyd",
+    "Type": "movie",
+    "Genre": "Action, Drama, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDEwOTRjNjgtOGY0MC00NGYxLWFmYmQtNjc1ZjVhMTc0OWUxXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English, French, Latin, Spanish"
+  },
+  "tt6966692": {
+    "Title": "Green Book",
+    "Director": "Peter Farrelly",
+    "Writer": "Nick Vallelonga, Brian Hayes Currie, Peter Farrelly",
+    "Type": "movie",
+    "Genre": "Biography, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDU5YTNmMmItN2QxNy00OGQ0LTg5MTctNzFmYjEzZjcwN2UwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Italian, Russian, German"
+  },
+  "tt0208092": {
+    "Title": "Snatch",
+    "Director": "Guy Ritchie",
+    "Writer": "Guy Ritchie",
+    "Type": "movie",
+    "Genre": "Comedy, Crime",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzk5NjJkMTQtN2IyNC00YWM5LTlhZmMtNGI3MWNhMTU1YTc4XkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "Language": "English, Russian"
+  },
+  "tt0095016": {
+    "Title": "Die Hard",
+    "Director": "John McTiernan",
+    "Writer": "Roderick Thorp, Jeb Stuart, Steven E. de Souza",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMGNlYmM1NmQtYWExMS00NmRjLTg5ZmEtMmYyYzJkMzljYWMxXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, German, Italian, Japanese"
+  },
+  "tt0052357": {
+    "Title": "Vertigo",
+    "Director": "Alfred Hitchcock",
+    "Writer": "Alec Coppel, Samuel A. Taylor, Pierre Boileau",
+    "Type": "movie",
+    "Genre": "Mystery, Romance, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzEyZTUxMWItMGVhYy00Y2NlLTljYTMtYzBmMzI1YmUyMDBkXkEyXkFqcGc@._V1_QL75_UX380_CR0,13,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0033467": {
+    "Title": "Citizen Kane",
+    "Director": "Orson Welles",
+    "Writer": "Herman J. Mankiewicz, Orson Welles, Roger Q. Denny",
+    "Type": "movie",
+    "Genre": "Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjk1ZDJlMmUtOWQ0Zi00MDM5LTk1OGYtODczNjFmMGYwZGVkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Italian"
+  },
+  "tt0062622": {
+    "Title": "2001: A Space Odyssey",
+    "Director": "Stanley Kubrick",
+    "Writer": "Stanley Kubrick, Arthur C. Clarke",
+    "Type": "movie",
+    "Genre": "Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjU0NDFkMTQtZWY5OS00MmZhLTg3Y2QtZmJhMzMzMWYyYjc2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Russian, French"
+  },
+  "tt0105236": {
+    "Title": "Reservoir Dogs",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino, Roger Avary",
+    "Type": "movie",
+    "Genre": "Crime, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmMzYjg4NDctYWY0Mi00OGViLWIzMTMtYWNlZGY5ZDJmYjk3XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt2106476": {
+    "Title": "The Hunt",
+    "Director": "Thomas Vinterberg",
+    "Writer": "Thomas Vinterberg, Tobias Lindholm",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTg2NDg3ODg4NF5BMl5BanBnXkFtZTcwNzk3NTc3Nw@@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "Language": "Danish, English, Polish"
+  },
+  "tt0113277": {
+    "Title": "Heat",
+    "Director": "Michael Mann",
+    "Writer": "Michael Mann",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTkxYjU1OTMtYWViZC00ZjAzLWI3MDktZGQ2N2VmMjVjNDRlXkEyXkFqcGc@._V1_QL75_UY562_CR6,0,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt0056172": {
+    "Title": "Lawrence of Arabia",
+    "Director": "David Lean",
+    "Writer": "Robert Bolt, Michael Wilson",
+    "Type": "movie",
+    "Genre": "Adventure, Biography, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjY0YTQ1OTAtYjEyNy00NTQ4LThlMTQtM2QwYTVhYWFhNjU5XkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "Language": "English, Arabic, Turkish"
+  },
+  "tt1187043": {
+    "Title": "3 Idiots",
+    "Director": "Rajkumar Hirani",
+    "Writer": "Abhijat Joshi, Rajkumar Hirani, Vidhu Vinod Chopra",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzc4ZWQ3NmYtODE0Ny00YTQ4LTlkZWItNTBkMGQ0MmUwMmJlXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "Language": "Hindi, English"
+  },
+  "tt0027977": {
+    "Title": "Modern Times",
+    "Director": "Charles Chaplin",
+    "Writer": "Charles Chaplin",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODVkZGFhNGQtYjdiYi00Njc4LWFmYTItNTlmNzJjMTg1ZDc5XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0095765": {
+    "Title": "Cinema Paradiso",
+    "Director": "Giuseppe Tornatore",
+    "Writer": "Giuseppe Tornatore, Vanna Paoli",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTljNzc4YWEtYTZlMS00ODMyLWIwMTAtNWQxY2VkMDEwYTk5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "Italian"
+  },
+  "tt0054215": {
+    "Title": "Psycho",
+    "Director": "Alfred Hitchcock",
+    "Writer": "Joseph Stefano, Robert Bloch",
+    "Type": "movie",
+    "Genre": "Drama, Horror, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjZhMzFiZjItODA3ZC00MmRhLWIzMGYtMmVjOWUwYTA3MTRjXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt6751668": {
+    "Title": "Parasite",
+    "Director": "Bong Joon Ho",
+    "Writer": "Bong Joon Ho, Han Jin-won",
+    "Type": "movie",
+    "Genre": "Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjk1Y2U4MjQtY2ZiNS00OWQyLWI3MmYtZWUwNmRjYWRiNWNhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "Korean, English"
+  },
+  "tt0172495": {
+    "Title": "Gladiator",
+    "Director": "Ridley Scott",
+    "Writer": "David Franzoni, John Logan, William Nicholson",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0088763": {
+    "Title": "Back to the Future",
+    "Director": "Robert Zemeckis",
+    "Writer": "Robert Zemeckis, Bob Gale",
+    "Type": "movie",
+    "Genre": "Adventure, Comedy, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmM3ZjE0NzctNjBiOC00MDZmLTgzMTUtNGVlOWFlOTNiZDJiXkEyXkFqcGc@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0047478": {
+    "Title": "Seven Samurai",
+    "Director": "Akira Kurosawa",
+    "Writer": "Akira Kurosawa, Shinobu Hashimoto, Hideo Oguni",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjliMWExOTMtZDQ3ZS00NWU3LWIyN2EtMjllNzk3ZTNlYzg4XkEyXkFqcGc@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "Language": "Japanese"
+  },
+  "tt0167261": {
+    "Title": "The Lord of the Rings: The Two Towers",
+    "Director": "Peter Jackson",
+    "Writer": "J.R.R. Tolkien, Fran Walsh, Philippa Boyens",
+    "Type": "movie",
+    "Genre": "Adventure, Drama, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMGQxMDdiOWUtYjc1Ni00YzM1LWE2NjMtZTg3Y2JkMjEzMTJjXkEyXkFqcGc@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+    "Language": "English, Sindarin, Old English"
+  },
+  "tt0120737": {
+    "Title": "The Lord of the Rings: The Fellowship of the Ring",
+    "Director": "Peter Jackson",
+    "Writer": "J.R.R. Tolkien, Fran Walsh, Philippa Boyens",
+    "Type": "movie",
+    "Genre": "Adventure, Drama, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzIxMDQ2YTctNDY4MC00ZTRhLTk4ODQtMTVlOWY4NTdiYmMwXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English, Sindarin"
+  },
+  "tt0167260": {
+    "Title": "The Lord of the Rings: The Return of the King",
+    "Director": "Peter Jackson",
+    "Writer": "J.R.R. Tolkien, Fran Walsh, Philippa Boyens",
+    "Type": "movie",
+    "Genre": "Adventure, Drama, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Quenya, Old English, Sindarin"
+  },
+  "tt0060196": {
+    "Title": "The Good, the Bad and the Ugly",
+    "Director": "Sergio Leone",
+    "Writer": "Luciano Vincenzoni, Sergio Leone, Agenore Incrocci",
+    "Type": "movie",
+    "Genre": "Adventure, Drama, Western",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMWM5ZjQxM2YtNDlmYi00ZDNhLWI4MWUtN2VkYjBlMTY1ZTkwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Italian"
+  },
+  "tt8116258": {
+    "Title": "Thiruda Thirudi",
+    "Director": "Subramaniam Siva",
+    "Writer": "Subramaniam Siva",
+    "Type": "movie",
+    "Genre": "Comedy, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOWE1M2I4NDMtMjMyYS00MzAyLWIzZTItMWEzNzQwYzE5NzA3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0375880": {
+    "Title": "Kaadhal Konden",
+    "Director": "K. Selvaraghavan",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Drama, Romance, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDQ4MzkwMTUtYWFkZi00MjE3LWIzNjUtNGY1ODQ2NDUwYjAyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2396443": {
+    "Title": "Devathayai Kanden",
+    "Director": "Boopathy Pandian",
+    "Writer": "Boopathy Pandian",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYWFkYzcyMmYtMmUyYy00NmYxLTg4NTEtNzk1MWYwMmUyZDc0XkEyXkFqcGdeQXVyMzYxOTQ3MDg@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0423286": {
+    "Title": "Sullan",
+    "Director": "Ramana",
+    "Writer": "Abhiraj Jha, Ramana",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTBmYzJiZDEtNDQ3OS00MTc3LThkYzYtZmNkMjlkNmEwMWRlXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1744880": {
+    "Title": "Puthukkottaielerenthu Saravanan",
+    "Director": "S.S. Stanley",
+    "Writer": "S.S. Stanley",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzM4ODZiN2YtNmJiNS00Njk5LWFkNWUtYjM3NzUxMzY4NTRkXkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt3358534": {
+    "Title": "Thiruvilaiyaadal Aarambam",
+    "Director": "Boopathy Pandian",
+    "Writer": "Boopathy Pandian",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzNlMTM0M2QtOWJhYi00ZDlkLTg1YmEtNDc3Yzc4OTMxZTM2XkEyXkFqcGc@._V1_QL75_UY562_CR19,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1388444": {
+    "Title": "Yaaradi Nee Mohini",
+    "Director": "Mithran Jawahar",
+    "Writer": "K. Selvaraghavan",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzNhODRiNjktMWU5Ni00YjVjLWIzYTctZGZlYWQzOTY4NzgzXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1956589": {
+    "Title": "Padikkathavan",
+    "Director": "Suraj, C. Raja Durai",
+    "Writer": "Suraj",
+    "Type": "movie",
+    "Genre": "Action",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjRiNjhjOGQtZTBkMC00YmM0LThjMjAtNWVkMjQ3OGNlYzdmXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1708487": {
+    "Title": "Kutty",
+    "Director": "Mithran Jawahar",
+    "Writer": "Sukumar",
+    "Type": "movie",
+    "Genre": "Action, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmVkNjAzYjEtY2ZhNS00NDJkLThlNzgtNDRjZmU0NGU0MWJiXkEyXkFqcGdeQXVyMTY1MzAyNjU4._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1830890": {
+    "Title": "Uthama Puthiran",
+    "Director": "Mithran Jawahar",
+    "Writer": "Gopimohan",
+    "Type": "movie",
+    "Genre": "Comedy, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTFlOTc2OGMtOWNiZC00N2FmLTg5MDktMjFkNWFiZDg4NDc3XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1874708": {
+    "Title": "Seedan",
+    "Director": "Subramaniam Siva",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Family",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTAxZWY0MjEtMTM4Mi00MGU4LTlkNzItYmNjNTdhZTRjY2E5XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1887807": {
+    "Title": "Mappillai",
+    "Director": "Suraj",
+    "Writer": "Mayank Jain",
+    "Type": "movie",
+    "Genre": "Action, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTVkZGZiYmEtZjViNS00YjUwLWEwN2EtZjM5NDhmY2RkNDNlXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1987021": {
+    "Title": "Venghai",
+    "Director": "Hari",
+    "Writer": "Hari",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjk0MGEwZGQtZDcyMS00ZmZiLThhYTgtMDY1MGE0Y2M0MDhkXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2072167": {
+    "Title": "Mayakkam Enna",
+    "Director": "K. Selvaraghavan",
+    "Writer": "K. Selvaraghavan",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjIyMWE4NTUtOGI0Yi00MDgzLTg1ZjAtMGQxOGM4N2Y3ODc1XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2123129": {
+    "Title": "3",
+    "Director": "Aishwarya Rajinikanth",
+    "Writer": "Dhanush, Aishwarya Rajinikanth",
+    "Type": "movie",
+    "Genre": "Drama, Mystery, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDU2MzJlZjUtZmViNy00MDA0LWJiOTEtMWMzZTEwODhjNjhiXkEyXkFqcGc@._V1_QL75_UY562_CR83,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt2877104": {
+    "Title": "Ethir Neechal",
+    "Director": "R.S. Durai Senthilkumar",
+    "Writer": "R.S. Durai Senthilkumar",
+    "Type": "movie",
+    "Genre": "Comedy, Romance, Sport",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmRlMDJhODUtN2UwMC00YTVmLThiMjMtZGU1OGY4NTJlZGFkXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2793930": {
+    "Title": "Maryan",
+    "Director": "Bharat Bala",
+    "Writer": "Bharat Bala, R.N. Joe D'Cruz, Sriram Rajan",
+    "Type": "movie",
+    "Genre": "Action, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjQ2OWQ1MmUtNzcwZi00Y2YzLTg5YWUtMjQ3YzczYmUyYmQ5XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt3219310": {
+    "Title": "Naiyaandi",
+    "Director": "A. Sarkunam",
+    "Writer": "A. Sarkunam",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTE5YzZlOWUtNzI5MC00NzFmLWIzYjItMTVmN2U2NGNlZTY3XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt3822396": {
+    "Title": "Velaiyilla Pattathari",
+    "Director": "Velraj",
+    "Writer": "Velraj",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDVhNzBlYzUtMzk0NS00MDNiLTkwODctNGM0NGRmMWZiMGIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt3836958": {
+    "Title": "Shamitabh",
+    "Director": "R Balki",
+    "Writer": "R Balki",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmFhMjQ0NDEtZjQwNy00OWI0LTkzZTktMjE3NDZiZmNiZGMxXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Hindi"
+  },
+  "tt2002868": {
+    "Title": "Anegan",
+    "Director": "K.V. Anand",
+    "Writer": "K.V. Anand, D. Suresh, A.N. Balakrishnan",
+    "Type": "movie",
+    "Genre": "Action, Romance, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjdiYzczNDQtYmQxMC00YTM4LTk3NTUtNzA1NmU4OGJjMTUzXkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt4859246": {
+    "Title": "Maari",
+    "Director": "Balaji Mohan",
+    "Writer": "Balaji Mohan, Rishabh Purohit",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZGNkNzBmY2YtMzM5NC00MmExLTk3MGYtYmJmNDE1MDQzMDdjXkEyXkFqcGc@._V1_QL75_UY562_CR28,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt5124096": {
+    "Title": "Thanga Magan",
+    "Director": "Velraj",
+    "Writer": "Velraj",
+    "Type": "movie",
+    "Genre": "Action, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDc3ZWRjNzAtY2U3Zi00MzBhLWE3M2EtNmFkYzU3MjE4MDIzXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt5959700": {
+    "Title": "Thodari",
+    "Director": "Prabu Solomon",
+    "Writer": "Prabu Solomon",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDdkMGQyOTUtNGM1ZC00OTIxLWE3ZTUtM2NhYWI1MDRlYzAyXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt6734886": {
+    "Title": "Power Paandi",
+    "Director": "Dhanush",
+    "Writer": "Dhanush, Subramaniam Siva",
+    "Type": "movie",
+    "Genre": "Action, Drama, Musical",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODk1MTVmZjktNmViMC00MGYyLTlhNTMtM2NlNGQ0ZTA0MjNjXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt7019812": {
+    "Title": "Velaiilla Pattadhari 2",
+    "Director": "Soundarya Rajinikanth Vishagan",
+    "Writer": "Dhanush, Anand Goradia, Swati Goradiya",
+    "Type": "movie",
+    "Genre": "Action, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjliYTEzYjItZmY2Ny00YTFkLTkwMGQtZGVmMTA4NTkyZjExXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil, Telugu"
+  },
+  "tt5371168": {
+    "Title": "The Extraordinary Journey of the Fakir",
+    "Director": "Ken Scott",
+    "Writer": "Romain Puértolas, Luc Bossi, Ken Scott",
+    "Type": "movie",
+    "Genre": "Adventure, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmRhZGY0Y2MtYzc2YS00ZWQ3LTg3NTAtYmIyOTBmYWExZjNkXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "Language": "English, Tamil"
+  },
+  "tt7510798": {
+    "Title": "Maari 2",
+    "Director": "Balaji Mohan",
+    "Writer": "Rishabh Purohit",
+    "Type": "movie",
+    "Genre": "Action, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTNhNjEzMWYtZDBmYi00ZTE5LWFkYTMtOTgyMmE5NTFlM2I4XkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt11581174": {
+    "Title": "Karnan",
+    "Director": "Mari Selvaraj",
+    "Writer": "Mari Selvaraj",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzIyNzQwM2UtNzU2MS00MWNhLTkyYmQtZDc4NmYxNzU0NGY0XkEyXkFqcGc@._V1_QL75_UY562_CR51,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt9766332": {
+    "Title": "Atrangi Re",
+    "Director": "Aanand L Rai",
+    "Writer": "Himanshu Sharma, Vikramjeet Singh",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOWU2MjRlZTYtMTA3MC00ZWFiLTlkYTMtZTJmMzM4MjQ0NjU2XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "Hindi"
+  },
+  "tt1649418": {
+    "Title": "The Gray Man",
+    "Director": "Anthony Russo, Joe Russo",
+    "Writer": "Joe Russo, Christopher Markus, Stephen McFeely",
+    "Type": "movie",
+    "Genre": "Action, Mystery, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmFhZTNlNzctZGQzZi00MTA3LThiNjMtYWQzNjUzMjNjZjA3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt11772746": {
+    "Title": "Thiruchitrambalam",
+    "Director": "Mithran Jawahar",
+    "Writer": "Mithran Jawahar",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Musical",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzUwZTMxZDItYTUzYi00YjQ5LWI1NjctMDc2MGUyYWE4YWYwXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt13845438": {
+    "Title": "Naane Varuvean",
+    "Director": "K. Selvaraghavan",
+    "Writer": "Dhanush, K. Selvaraghavan",
+    "Type": "movie",
+    "Genre": "Action, Horror, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMGFkMmJkOWQtZmQ3NC00YjI2LWJlY2MtOTk1OGI2NDI5ZWIzXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt26233598": {
+    "Title": "Raayan",
+    "Director": "Dhanush",
+    "Writer": "Manish Bhawan, Dhanush",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjY2N2JhNTMtYjMwZi00YWVmLTkzNDItNzEwMGE1YjgxYTg2XkEyXkFqcGc@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt37458112": {
+    "Title": "D54",
+    "Director": "N/A",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "N/A",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZGU0Njc4YjMtODZlYy00NjViLWIzYTgtYWViZjQwYzhiYTk1XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0154162": {
+    "Title": "Arangetram",
+    "Director": "K. Balachander",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTQyMzA0NGYtMTgyNS00M2VlLWJmM2UtNzBlYTEzYTUwZDhhXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0187108": {
+    "Title": "Guru",
+    "Director": "I.V. Sasi",
+    "Writer": "Kamal Haasan",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BY2FiN2I0OWQtNWM1NS00MWY5LTlkZmQtNjY2ZTI2ZTc3M2NiXkEyXkFqcGdeQXVyODEzOTQwNTY@._V1_SX300.jpg",
+    "Language": "Tamil, Telugu, Hindi"
+  },
+  "tt0251355": {
+    "Title": "Pushpaka Vimana",
+    "Director": "Singeetam Srinivasa Rao",
+    "Writer": "Singeetam Srinivasa Rao",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmNlNWU0MDAtODFkNS00Zjg5LTkzZGQtOGQ5NGVjZDUwNTUyXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "Language": "None"
+  },
+  "tt0096827": {
+    "Title": "Apoorva Sagodharargal",
+    "Director": "Singeetam Srinivasa Rao",
+    "Writer": "Panchu Arunachalam, Kamal Haasan, Manohar Shyam Joshi",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWVmMTgyMWMtZThhZi00NzE4LTk0ZDQtZGFhZDk3YzFkYmU1XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0140377": {
+    "Title": "Michael Madana Kama Rajan",
+    "Director": "Singeetam Srinivasa Rao",
+    "Writer": "Kamal Haasan, Kader Kashmiri, Crazy Mohan",
+    "Type": "movie",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjc4YzZhYWUtZjA3MC00ZDNlLWJiYjUtNGZmMmMwM2JlMWQ4XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0140090": {
+    "Title": "Guna",
+    "Director": "Santhana Bharathi",
+    "Writer": "Balakumaran, John Edathattil",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzhhMWUxM2EtYjAyNS00ZGNkLWI5Y2UtNThmOWQ1YWNjM2FhXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0318696": {
+    "Title": "Singaaravelan",
+    "Director": "R.V. Udhaya Kumar",
+    "Writer": "Panchu Arunachalam, R.V. Udhaya Kumar",
+    "Type": "movie",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmFmN2JhYzAtMmQzYS00Y2U5LTg5MzQtY2E1MmZjYjUwM2U0XkEyXkFqcGdeQXVyODEzOTQwNTY@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0264820": {
+    "Title": "Magalir Mattum",
+    "Director": "Singeetam Srinivasa Rao",
+    "Writer": "Kamal Haasan, Crazy Mohan",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTc4MWFhNGItZTZjOS00NzVjLTk1OTctMzY3MGQwMTRiZDFhXkEyXkFqcGdeQXVyODEzOTQwNTY@._V1_SX300.jpg",
+    "Language": "Tamil, Malayalam, Telugu"
+  },
+  "tt0140534": {
+    "Title": "Sathi Leelavathi",
+    "Director": "Balu Mahendra",
+    "Writer": "Anannthu, Kamal Haasan, Balu Mahendra",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYWFkNGZjYmYtZGE4OS00YzQwLWFiNmMtYzU3YWE0YTMyNDVkXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0116630": {
+    "Title": "Indian",
+    "Director": "Shankar Shanmugham",
+    "Writer": "Shankar Shanmugham, Umesh Sharma, Sujatha",
+    "Type": "movie",
+    "Genre": "Action, Drama, Musical",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzc0ZDU5YjQtYWRiOC00ZjEyLTgxNDgtMjZlYTE5NThhMTBjXkEyXkFqcGc@._V1_QL75_UY562_CR26,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0139872": {
+    "Title": "Avvai Shanmugi",
+    "Director": "K.S. Ravikumar",
+    "Writer": "Crazy Mohan, K.S. Ravikumar",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZGU3OTA1MWUtNjI4Yi00OWU2LWFhMWMtMDc1ZjhkMzU5OWFiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1263790": {
+    "Title": "Kaathala Kaathala",
+    "Director": "Singeetam Srinivasa Rao",
+    "Writer": "Crazy Mohan, Kamal Haasan",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNWJhZjY0ZDYtMGFkZC00MWYxLTkyMzktYmZmNmRjYTI4ZTQyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0262037": {
+    "Title": "Thenali",
+    "Director": "K.S. Ravikumar",
+    "Writer": "Crazy Mohan, Ramakrishna, K.S. Ravikumar",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzM0ZGQ5NDEtODA5Ny00YWE1LTgyODUtM2UyNzJjMjk5NGQyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0422908": {
+    "Title": "Pammal K. Sambandam",
+    "Director": "Mouli",
+    "Writer": "Crazy Mohan, Mouli",
+    "Type": "movie",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzRlMjY1ZTYtOTgyYS00YzFkLWE0OWQtZTNkODRmOWY1NzY3XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil, Telugu"
+  },
+  "tt0385928": {
+    "Title": "Panchatanthiram",
+    "Director": "K.S. Ravikumar",
+    "Writer": "Kamal Haasan, Crazy Mohan, K.S. Ravikumar",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGE5NmI2ZmItZGI3Ni00OTdiLTkxNTQtMDY4N2Y2YzBiODQzXkEyXkFqcGc@._V1_QL75_UY562_CR57,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0367495": {
+    "Title": "Anbe Sivam",
+    "Director": "Sundar C.",
+    "Writer": "Kamal Haasan, Madan, Mohan Nair",
+    "Type": "movie",
+    "Genre": "Adventure, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjY2NDNhOTItNjAwMi00ZjA0LTkzOGYtNWJkZmZiN2FlODU4XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil, Hindi"
+  },
+  "tt0382866": {
+    "Title": "Nala Damayanthi",
+    "Director": "Mouli",
+    "Writer": "Kamal Haasan, Mouli",
+    "Type": "movie",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzQ2ZjYxZjYtNDM2My00NzY0LTg2YmItN2I3Njk0Njg3YmQyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil, English"
+  },
+  "tt0364647": {
+    "Title": "Virumandi",
+    "Director": "Kamal Haasan",
+    "Writer": "H. Banerjee, Kamal Haasan",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDVjYzQyMGEtYjJmYS00NTU1LWJjYjYtMTkxNTkwOGZjZjllXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0423470": {
+    "Title": "Vasoolraja M.B.B.S",
+    "Director": "Sarann",
+    "Writer": "Crazy Mohan, Sarann",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzMxMDdjMWYtZDM1MS00YjJjLWIyNDUtMmUzYTRmMmQ3OGRiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0455829": {
+    "Title": "Vettaiyaadu Vilaiyaadu",
+    "Director": "Gautham Vasudev Menon",
+    "Writer": "Dasaradh, Meghana Karthik, Gautham Vasudev Menon",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTk3NWZkY2QtNmM1My00ZTA5LWFhZjEtZDRlYmI3NDljMWFhXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0479651": {
+    "Title": "Dasavatharam",
+    "Director": "K.S. Ravikumar",
+    "Writer": "Kamal Haasan, Madhiyalagan Subbaiah, Atul Tiwari",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTY1MGY4MmMtYWNlYi00ZDVmLTg2ZjktZTgxMmJlZDQzZmY3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1417299": {
+    "Title": "Unnaipol Oruvan",
+    "Director": "Chakri Toleti",
+    "Writer": "Kamal Haasan, Ee. Raa. Murugan, Kaasi Nadimpalli",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDZiMjg3ZDktNDEwMC00ZmFjLTk4ZTAtZWU5ZTFiZjg3MDAyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil, Telugu, English, Malayalam"
+  },
+  "tt2199711": {
+    "Title": "Vishwaroopam",
+    "Director": "Kamal Haasan",
+    "Writer": "H. Banerjee, Kamal Haasan, Atul Tiwari",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDlmZWJjYTAtODQ3OS00Y2ZmLTk3ZWMtODEzYzY2MWNkMDEzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "Tamil, English, Hindi"
+  },
+  "tt3681422": {
+    "Title": "Uttama Villain",
+    "Director": "Ramesh Aravind",
+    "Writer": "Kamal Haasan, Crazy Mohan",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNWQzNmZjOGQtNDYwNC00YTBkLWI4MmMtNjdiYWViMTBhNzI2XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil, Telugu"
+  },
+  "tt4429128": {
+    "Title": "Papanasam",
+    "Director": "Jeethu Joseph",
+    "Writer": "Jayamohan, Jeethu Joseph, Suka",
+    "Type": "movie",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzI4NjgyZGItM2FmNS00NjlmLWFkZDAtNGYxNjQzZTQ4YTFhXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt4937812": {
+    "Title": "Thoongaa Vanam",
+    "Director": "Rajesh M. Selva",
+    "Writer": "Kamal Haasan, Frédéric Jardin, Abburi Ravi",
+    "Type": "movie",
+    "Genre": "Action, Crime, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmVmYjBjZGYtN2VmZS00ZTQ2LWJmODktOTg4MzI4NGI2ZjVjXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil, Telugu"
+  },
+  "tt2677064": {
+    "Title": "Vishwaroopam 2",
+    "Director": "Kamal Haasan",
+    "Writer": "Kamal Haasan, Atul Tiwari, Shashank Vennelakanti",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDE3Yzk4M2EtNDkzZS00N2IzLTkxZmYtNWRmOWE2M2E2Zjc3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt10701074": {
+    "Title": "Ponniyin Selvan: Part I",
+    "Director": "Mani Ratnam, Sruti Harihara Subramanian",
+    "Writer": "Mani Ratnam, Jayamohan, Kumaravel",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjI2ZmRmODEtZmEyYS00OWY3LTlhNWEtODhlZjQyNjVlMWU0XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Malayalam, Kannada, Telugu, Tamil"
+  },
+  "tt22444570": {
+    "Title": "Ponniyin Selvan: Part Two",
+    "Director": "Mani Ratnam",
+    "Writer": "Divya Prakash Dubey, Jayamohan, Kalki Krishnamoorthy",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmU1ZmQwMGYtZjY1MS00NGE0LTkzMzgtN2UyYTNiZDFhNTc2XkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt12735488": {
+    "Title": "Kalki 2898 AD",
+    "Director": "Nag Ashwin",
+    "Writer": "Nag Ashwin",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTM3ZGUwYTEtZTI5NS00ZmMyLTk2YmQtMWU4YjlhZTI3NjRjXkEyXkFqcGc@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "Language": "Telugu"
+  },
+  "tt0140448": {
+    "Title": "Pathinaru Vayathinile",
+    "Director": "Bharathiraja",
+    "Writer": "Bharathiraja, P. Kalaimani",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjc3MjdjYTctNDM1Zi00OWUxLWE1MmQtY2E1OTUxYzY1YjllXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0364236": {
+    "Title": "Billa",
+    "Director": "R. Krishnamurthy",
+    "Writer": "A.L. Narayanan",
+    "Type": "movie",
+    "Genre": "Action, Crime, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTIzZDVmZWUtYzRkZC00MDAyLTk0NjUtOWI4Y2JiODhmOTQyXkEyXkFqcGdeQXVyOTk3NTc2MzE@._V1_SX300.jpg",
+    "Language": "Tamil, Hindi"
+  },
+  "tt0279249": {
+    "Title": "Murattu Kaalai",
+    "Director": "S.P. Muthuraman",
+    "Writer": "Panchu Arunachalam",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BY2IyOGIxZTQtMDFjMi00YTc1LTg5NTAtN2YzNGE5NDZlOTcyXkEyXkFqcGdeQXVyNjQ1MDcxNzM@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0155265": {
+    "Title": "Thillu Mullu",
+    "Director": "K. Balachander",
+    "Writer": "K. Balachander, Visu",
+    "Type": "movie",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTExOTU1NDUtYzkxZS00ZjliLTk1YjItNzZmNzhkYjBkZWE5XkEyXkFqcGdeQXVyOTk3NTc2MzE@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0318992": {
+    "Title": "Anbulla Rajanikant",
+    "Director": "K. Nataraj",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Action, Drama, Family",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNmIwYzViNjQtY2MxNC00NWEwLWI0M2YtNmUwODg2ZmViZmVhXkEyXkFqcGdeQXVyMjMwODI3NDE@._V1_SX300.jpg",
+    "Language": "Tamil, Hindi"
+  },
+  "tt0316369": {
+    "Title": "Padikkathavan",
+    "Director": "Rajasekar",
+    "Writer": "Rajasekar",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTRjYTM2NWEtNzA5Yi00MTg0LThlOWMtOWI1ZjY5NWQxYzFlXkEyXkFqcGdeQXVyNjQ1MDcxNzM@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0319887": {
+    "Title": "Mr. Bharath",
+    "Director": "S.P. Muthuraman",
+    "Writer": "Visu",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTczOWRlMTYtYWQzZi00NjZhLWFmMGYtYTJjNGEwYzE0ODBhXkEyXkFqcGc@._V1_QL75_UY562_CR15,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0319468": {
+    "Title": "Guru Sishyan",
+    "Director": "S.P. Muthuraman",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Action, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjI3MzdmYzctOTI5Zi00N2M3LTg2NDYtNzIxZTUyYzQ1YzJjXkEyXkFqcGdeQXVyOTk3NTc2MzE@._V1_SX300.jpg",
+    "Language": "Hindi, Tamil"
+  },
+  "tt0288784": {
+    "Title": "Rajathi Raja",
+    "Director": "R. Sundarajan",
+    "Writer": "R. Sundarajan",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODRmMWRiOTAtODVmNC00OGVmLWFmYzItYjIxMDY0OTk5YjA0XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0101649": {
+    "Title": "Thalapathi",
+    "Director": "Mani Ratnam",
+    "Writer": "Mani Ratnam, Umesh Sharma",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzIwZDlkOTEtZjI1Zi00ZGRmLWI2NDEtMjBmM2FjNGMxODEzXkEyXkFqcGdeQXVyMTY1MzAyNjU4._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0139859": {
+    "Title": "Annamalai",
+    "Director": "Suresh Krishna",
+    "Writer": "Suresh Krishna, Shanmuga Sundaram, Shanmugasundaram",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTdiOGQzN2QtMzdjNS00ZTkzLWEwYTktZWJlMzUyZjRlMzVkXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0313951": {
+    "Title": "Ejamaan",
+    "Director": "R.V. Udhaya Kumar",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTMwMjk0NmYtMThkMy00MmE0LWI2MzctODRkOTcyMGYwNGE0XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0139876": {
+    "Title": "Baasha",
+    "Director": "Suresh Krishna",
+    "Writer": "Suresh Krishna, Balakumaran, Gopal Ram",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWE4M2RlZTEtNGM0YS00NWIxLWFjNDEtOWJkMzY0MDQ0NTgwXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0140399": {
+    "Title": "Muthu",
+    "Director": "K.S. Ravikumar",
+    "Writer": "K.S. Ravikumar",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjM1NWVjOWMtMDhlMC00ZTkzLWI1N2UtNGJhNTJhYTA5ZjdiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0139861": {
+    "Title": "Arunachalam",
+    "Director": "Sundar C.",
+    "Writer": "Crazy Mohan, Crazy Mohan, Sundar C",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDIzZjY5ZmEtOGE0MS00YzA0LTg0YjYtNDQxMzgyODA1ZmI5XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0213969": {
+    "Title": "Padayappa",
+    "Director": "K.S. Ravikumar",
+    "Writer": "K.S. Ravikumar",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMWU1YjczOTctYmY2Ny00NDM5LTg5M2UtMGM5ZTVkNzY2YzA1XkEyXkFqcGc@._V1_QL75_UX380_CR0,18,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0326746": {
+    "Title": "Baba",
+    "Director": "Suresh Krishna",
+    "Writer": "Balakumaran, Gopu-Babu, Rajinikanth",
+    "Type": "movie",
+    "Genre": "Action, Drama, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmY3NjZmNWQtMTgyYS00MmY1LTk1NzctYzcxOGE3ZTViNjUzXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil, Telugu"
+  },
+  "tt0449869": {
+    "Title": "Chandramukhi",
+    "Director": "P. Vasu",
+    "Writer": "P. Vasu",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNmVjODBmODgtNmMwZC00OTZkLThkZTgtY2NiOTg0ZDU3MWUzXkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0479751": {
+    "Title": "Sivaji",
+    "Director": "S. Shankar",
+    "Writer": "Swanand Kirkire, S. Shankar, Sujatha",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmVlOTZmNWYtMDNlNC00MzE2LWFkN2MtYjJhOGNhNGUwMjk3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1305797": {
+    "Title": "Enthiran",
+    "Director": "Shankar Shanmugham",
+    "Writer": "Shankar Shanmugham, Madhan Karky, Swanand Kirkire",
+    "Type": "movie",
+    "Genre": "Action, Sci-Fi, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDUxOGQ5NzItYmM0ZC00YTg3LWFmZjEtOTEwZDBmMTE5Mzc1XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1562871": {
+    "Title": "Ra.One",
+    "Director": "Anubhav Sinha",
+    "Writer": "David Benullo, Kanika Dhillon, Niranjan Iyengar",
+    "Type": "movie",
+    "Genre": "Action, Sci-Fi, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzcyMjMxOTg4MF5BMl5BanBnXkFtZTcwNzEwMDE5Ng@@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "Hindi"
+  },
+  "tt2339505": {
+    "Title": "Kochadaiiyaan",
+    "Director": "Soundarya Rajinikanth Vishagan",
+    "Writer": "Kamlesh Pandey, K.S. Ravikumar",
+    "Type": "movie",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTA2ODIxOGItZGU1Zi00NjE1LWIwNTYtZmNhOTYyMGUzMDAzXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Hindi, Tamil"
+  },
+  "tt4020624": {
+    "Title": "Lingaa",
+    "Director": "K.S. Ravikumar",
+    "Writer": "Swanand Kirkire, Ponkumaran, K.S. Ravikumar",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmMxYmE5MTUtNGI2ZC00M2IyLWI0NWQtYzIxZWQyNmFiODU0XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt5071886": {
+    "Title": "Kabali",
+    "Director": "Pa. Ranjith",
+    "Writer": "Mohan Nair, Pa. Ranjith",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWVlOGZhODYtMWMxYy00ZWFlLWFjYzktYTg5OWFhYmQ0MDZhXkEyXkFqcGc@._V1_QL75_UY562_CR14,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt6929642": {
+    "Title": "Kaala",
+    "Director": "Pa. Ranjith",
+    "Writer": "Ranjeet Bahadur, Shivgopal Krishna, Maginan",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BY2JlN2E2NjQtYTFkYi00NGM4LThlM2YtZTgwYjMwYzE3MTQ3XkEyXkFqcGc@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt5080556": {
+    "Title": "2.0",
+    "Director": "Shankar Shanmugham",
+    "Writer": "Shankar Shanmugham, Jayamohan, Lakshmi Saravanakumar",
+    "Type": "movie",
+    "Genre": "Action, Fantasy, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjE1YTk1Y2ItZjQ1Ny00Y2RmLTg5OTYtYWFjZTdlMTFmYTEyXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "Language": "Tamil, Hindi"
+  },
+  "tt26936666": {
+    "Title": "Vettaiyan",
+    "Director": "T.J. Gnanavel",
+    "Writer": "T.J. Gnanavel",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjE0ZTVkY2ItNzY1ZS00ZmRjLWFkYmMtOTVlNGE5ZmEyODA4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0375997": {
+    "Title": "Nandha",
+    "Director": "Bala",
+    "Writer": "Bala",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BY2M0NmVlMWEtMzZkNi00OWM1LTgxNjctMzY5MWY4MzYxNzllXkEyXkFqcGc@._V1_QL75_UY562_CR32,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0375878": {
+    "Title": "Kaakha Kaakha",
+    "Director": "Gautham Vasudev Menon",
+    "Writer": "Morgan Anthony, Gautham Vasudev Menon",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTA0NjQwYmUtN2ViZS00MWI2LWI4NWEtMjBlYWUxMTYzMTI5XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0376076": {
+    "Title": "Pithamagan",
+    "Director": "Bala",
+    "Writer": "Bala",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmY5NjI3ZjktOTY2NS00OTQwLTllMzktYmE2OGFkYjkwOGMyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0375571": {
+    "Title": "Aayitha Ezhuthu",
+    "Director": "Mani Ratnam",
+    "Writer": "Mani Ratnam, Sujatha",
+    "Type": "movie",
+    "Genre": "Action, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZGE2Y2Q2NGItMmFiYi00ZjFmLTgxOTYtZDk5MGQ1ZTk0N2RiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0422934": {
+    "Title": "Perazhagan",
+    "Director": "Sasi Shankar",
+    "Writer": "Sasi Shankar, Singampuli",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGEyMjY4ZDQtNDBiMy00OGY1LTk2ZjAtZjExOTViM2RmMDA4XkEyXkFqcGdeQXVyMTY1MzAyNjU4._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1496797": {
+    "Title": "Maayavi",
+    "Director": "Singampuli",
+    "Writer": "Singampuli, Viji",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNmExMzkyMTQtNWYzOS00ZjY1LWJmM2QtMzA3MWNhYWU2NjNhXkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0449951": {
+    "Title": "Ghajini",
+    "Director": "A.R. Murugadoss",
+    "Writer": "A.R. Murugadoss, Shashank",
+    "Type": "movie",
+    "Genre": "Action, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTNlMWYyNmYtY2I3ZC00NjBhLThiZDYtZWU1MTkyOTMyMjkwXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0455309": {
+    "Title": "Aaru",
+    "Director": "Hari",
+    "Writer": "Hari, Sagruti Wadke",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjYyYzhlODMtZjczMi00YmQxLThlMDAtOGQ1MTNkYWZhM2JiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0464071": {
+    "Title": "Sillunu Oru Kaadhal",
+    "Director": "Obeli N. Krishna",
+    "Writer": "John Edathattil, Obeli N. Krishna",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjdjMTY1YmYtYjIxNC00MzQ4LWIzY2MtMGYwZTgyMjQ5MjA0XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1436481": {
+    "Title": "Vel",
+    "Director": "Hari",
+    "Writer": "Hari",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzBmN2RmYTQtZDRmNy00MDk0LWI5OWYtNDRkMGE0MmYwZjcxXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1273218": {
+    "Title": "Kuselan",
+    "Director": "P. Vasu",
+    "Writer": "Sreenivasan, Srinivasan, P. Vasu",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Family",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOGIzZTdmNGMtM2Y0My00ZmE5LTlhNGUtNWZkMzc5MTVjYjY3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Telugu, Tamil"
+  },
+  "tt1180583": {
+    "Title": "Vaaranam Aayiram",
+    "Director": "Gautham Vasudev Menon",
+    "Writer": "Meghana Karthik, Gautham Vasudev Menon",
+    "Type": "movie",
+    "Genre": "Action, Drama, Musical",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTViZTUxNzQtNzMxMi00NWY2LTkxZDctNGE5NzcxN2M5M2M2XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1355546": {
+    "Title": "Ayan",
+    "Director": "K.V. Anand",
+    "Writer": "K.V. Anand, D. Suresh, A.N. Balakrishnan",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODk2NTJlZmQtN2QyZC00OTBjLWEzY2YtYjM0NGQ3Y2M4Y2UzXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1483820": {
+    "Title": "Aadhavan",
+    "Director": "K.S. Ravikumar",
+    "Writer": "Ramesh Khanna, K S Ravikumar, K.S. Ravikumar",
+    "Type": "movie",
+    "Genre": "Action, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTJjZTIyN2ItZTA4OS00NGNiLWIxM2QtNjNhN2U4MWI4YWQ3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1655607": {
+    "Title": "Singam",
+    "Director": "Hari",
+    "Writer": "Hari, Mayank Jain",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOWVlNDBjMzItMWE4MS00ZDdiLTgwZmEtZDQxMWU3MjlmMmEwXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1806959": {
+    "Title": "Manmadhan Ambu",
+    "Director": "K.S. Ravikumar, Rajesh M. Selva",
+    "Writer": "Kamal Haasan, Meghana Karthik",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTVhMmIyNzEtYzg3Zi00YjA2LWJlOTQtYjRhNjU4NDY1NGI1XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1851988": {
+    "Title": "Ko",
+    "Director": "K.V. Anand",
+    "Writer": "K.V. Anand, D. Suresh, A.N. Balakrishnan",
+    "Type": "movie",
+    "Genre": "Action, Musical, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGFjZGEwZjgtYTc2My00ZDM1LWEwOWItMGNjM2NmOGIyYjM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1606376": {
+    "Title": "Avan Ivan",
+    "Director": "Bala",
+    "Writer": "Bala, Meghana Karthik",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWEyZjZjZmMtZWMyYi00MTViLTk3NTgtNGIxN2MzMGQ0M2Y3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1725795": {
+    "Title": "7aum Arivu",
+    "Director": "A.R. Murugadoss",
+    "Writer": "A.R. Murugadoss, AR Murugadoss",
+    "Type": "movie",
+    "Genre": "Action, Sci-Fi, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWI4ZDdiYmEtMGIyZC00NDBjLTkxODktZTYwZmFmMGExMzZlXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2246837": {
+    "Title": "Maattrraan",
+    "Director": "K.V. Anand",
+    "Writer": "K.V. Anand, D. Suresh, A.N. Balakrishnan",
+    "Type": "movie",
+    "Genre": "Action, Sci-Fi, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjM3YWU3YmEtZmVkYy00ZTZhLWEyNDAtNTZlMTUxOGRmNTM1XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt2816642": {
+    "Title": "Chennaiyil Oru Naal",
+    "Director": "Shahid Khader",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzE5ZGEzZTYtZDkyYi00OWY3LTgxZGYtMWEzYWMwMDBlM2Q0XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2309600": {
+    "Title": "Singam 2",
+    "Director": "Hari",
+    "Writer": "Hari, Shivgopal Krishna",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjk0ZDJhMTYtNDg2Zi00NjU0LTg5ODgtYzIxNjUzOGMwYjhmXkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt3563156": {
+    "Title": "Anjaan",
+    "Director": "N. Linguswamy, Suresh",
+    "Writer": "N. Linguswamy, Brindha Sarathy, Shyam Raj",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmUyY2VjOTItYTZlNi00MDcxLTg4MWMtMmQ0ZWQ1OTU4NWQwXkEyXkFqcGc@._V1_QL75_UY562_CR5,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt4328798": {
+    "Title": "Masss",
+    "Director": "Venkat Prabhu",
+    "Writer": "D.S. Kannan, Madhan Karky, Venkat Prabhu",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjVmMzIxYmYtZTI5OS00YmYwLThjY2ItOWRiZGY2YjU5OGUwXkEyXkFqcGc@._V1_QL75_UY562_CR26,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt5285050": {
+    "Title": "Pasanga 2",
+    "Director": "Pandiraaj",
+    "Writer": "Pandiraaj",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMWI4YzRlNTktZTNlMy00NDAwLWExMTgtYTdiNmQ1ODk5OWE0XkEyXkFqcGc@._V1_QL75_UY562_CR50,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt4981966": {
+    "Title": "24",
+    "Director": "Vikram K. Kumar",
+    "Writer": "Vikram Kumar, Vikram K. Kumar",
+    "Type": "movie",
+    "Genre": "Action, Drama, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzg2YTY0MjctMDkwYS00YWZhLWE5ZGYtNDBhZWI3NWY0NDlmXkEyXkFqcGc@._V1_QL75_UY562_CR16,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt5323640": {
+    "Title": "Singam 3",
+    "Director": "Hari, P.H. Kumanan",
+    "Writer": "Hari",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjk3YzhjMzYtYjg3NC00MDNhLWFmYmItMGUyOTU2N2JhOGYxXkEyXkFqcGc@._V1_QL75_UY562_CR12,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt6237966": {
+    "Title": "Thaanaa Serndha Koottam",
+    "Director": "Vignesh Shivan",
+    "Writer": "Neeraj Pandey, Vignesh Shivan",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Crime",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDE4ZTVmM2ItOTFiOS00ZTljLWEyMDAtYTM4N2NkZmY2MjQ0XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt8023734": {
+    "Title": "Kadaikutty Singam",
+    "Director": "Pandiraj",
+    "Writer": "Pandiraj",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BN2VhZmYyZmYtYjIzOC00ZDZlLWI0NmQtZjQ4MGE5OGMxMjBmXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt8094252": {
+    "Title": "NGK",
+    "Director": "K. Selvaraghavan, D. Prabakaran",
+    "Writer": "K. Selvaraghavan",
+    "Type": "movie",
+    "Genre": "Action, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDViNTk3NjQtYWE3My00MWJlLWE0MzctOWQxYzkzZjBkZGYxXkEyXkFqcGc@._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt8411144": {
+    "Title": "Kaappaan",
+    "Director": "K.V. Anand",
+    "Writer": "K.V. Anand, Pattukottai Prabhakar",
+    "Type": "movie",
+    "Genre": "Action, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmJiYzY5YTMtODFjYi00MmMyLWFiMzUtMWIzYzJhYjE4NjMwXkEyXkFqcGc@._V1_QL75_UY562_CR38,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt10189514": {
+    "Title": "Soorarai Pottru",
+    "Director": "Sudha Kongara",
+    "Writer": "Sudha Kongara, Shalini Ushadevi, Vijay Kumar",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTU5NTNmMjAtODM0Mi00YzU5LTk1OWQtZWU1NzZhMzBjYjY1XkEyXkFqcGc@._V1_QL75_UX380_CR0,35,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt22036406": {
+    "Title": "Kanguva",
+    "Director": "Siva",
+    "Writer": "Madhan Karky, Adi Narayana, Siva",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjE2OGYyMTctY2ZkYy00ZWMzLWIzNjEtMWIzNjkxZTMyM2QwXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt33988385": {
+    "Title": "Karuppu",
+    "Director": "RJ Balaji",
+    "Writer": "RJ Balaji, T S Gopi Krishnan, Karan Aravind Kumar",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjIwNjY5OTItMmM5Yi00MjM3LTliMzgtNTA0MzRlMDkzZDQ3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0361818": {
+    "Title": "Kushi",
+    "Director": "S.J. Suryah",
+    "Writer": "S.J. Suryah",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjdlY2MzNjItMzNjMC00OWNmLWI0ZGUtYzUzOTA4YzI0MzAxXkEyXkFqcGdeQXVyMTY0MDk0NjE3._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0948462": {
+    "Title": "Priyamanavale",
+    "Director": "K. Selvabharathi",
+    "Writer": "Bhupati Raja",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjBiYWU4NWMtMDE0Yi00ZWE2LWI2MzQtNTdkYjc4ZmM4YTgyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0308280": {
+    "Title": "Friends",
+    "Director": "Siddique",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMGE2OTk2NGYtM2RjZC00NjRiLTgxMDktYjNmNWEyZGRkMTY2XkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt2778674": {
+    "Title": "Badri",
+    "Director": "P.A. Arun Prasad",
+    "Writer": "N. Prasanna Kumar, P.A. Arun Prasad",
+    "Type": "movie",
+    "Genre": "Action, Sport",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNmZjOGE0OTEtZTg0Mi00MzhhLTg5ZTgtMmI0MTk0MjE4MThlXkEyXkFqcGc@._V1_QL75_UY562_CR14,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt6832682": {
+    "Title": "Shahjahan",
+    "Director": "K.S. Ravi",
+    "Writer": "Prasanna Kumar, K.S. Ravi",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BY2Q4YjQ0YzItMDFiNy00ODllLTg2ZDctN2VkZDMzYzVlYjcwXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0330977": {
+    "Title": "Thamizhan",
+    "Director": "Abdul Majith",
+    "Writer": "S.A. Chandrashekhar, Abdul Majith",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmM2YTQxZTAtNWRjMy00YzFiLWE0YmQtMzNjMDYzM2I1NTYyXkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2326107": {
+    "Title": "Youth",
+    "Director": "Vincent Selva",
+    "Writer": "Prasanna Kumar, Trivikram Srinivas",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjhjN2EyNzktOTRmOC00MDZkLTk5YzktY2E5NGZhOTdhNDNjXkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2325539": {
+    "Title": "Bagavathi",
+    "Director": "A. Venkatesh",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmFjMTg3NGItYmY2OC00N2I5LTg5NGUtNmM1YWVmM2Y2NmE5XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0476706": {
+    "Title": "Vaseegara",
+    "Director": "K. Selvabharathi",
+    "Writer": "K. Selva Bharathy, Trivikram Srinivas",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTEzMDFiNGYtMWI0MS00NWYyLWI2NTAtYjBkZDRlZTQxNjEyXkEyXkFqcGdeQXVyMTY1MzAyNjU4._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0408126": {
+    "Title": "Pudhiya Geethai",
+    "Director": "K.P. Jagan",
+    "Writer": "K.P. Jagan",
+    "Type": "movie",
+    "Genre": "Action, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGQzNTJiY2QtYWE3Ny00M2EzLWFkMjAtYTAwMzAyMjlhMzlkXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt3332304": {
+    "Title": "Thirumalai",
+    "Director": "Ramana",
+    "Writer": "Gautam Ghosh, Ramana",
+    "Type": "movie",
+    "Genre": "Action, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMWEyYjBkZjQtNjJlMi00MTQ1LWIzZGYtNDQwYzM0NTNjYWFiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0422320": {
+    "Title": "Ghilli",
+    "Director": "Dharani",
+    "Writer": "Bharathan, Dharani, Gunasekhar",
+    "Type": "movie",
+    "Genre": "Action, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTFiODU5NjEtOTNjMy00MzUzLWEzYTMtZGU0NTdmYjkwNTM4XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0422689": {
+    "Title": "Madurey",
+    "Director": "R. Madhesh",
+    "Writer": "Bharathan, R. Madhesh",
+    "Type": "movie",
+    "Genre": "Action",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzVlZjc4OWEtMTJjMi00MzZhLThjYmEtOGZhNTFlOWZlM2IxXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0475756": {
+    "Title": "Thirupaachi",
+    "Director": "Perarasu",
+    "Writer": "Perarasu",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjQ4NjdhYzktMTYyMi00ZmRmLTllNmItZjg4ODNiM2NhZTdmXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0453201": {
+    "Title": "Sachien",
+    "Director": "John Mahendran",
+    "Writer": "John Mahendran, Mohan Nair",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjRjMzFlYTMtZTdkMS00NDBjLWI5MzEtZDY5NzM5ZjFmYTkzXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0455767": {
+    "Title": "Sivakaasi",
+    "Director": "Perarasu",
+    "Writer": "Perarasu",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjQxZGM5OWUtN2IyMC00NmIxLWJkZGUtMjhlZmFkYjEzMTE3XkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt0769499": {
+    "Title": "Aathi",
+    "Director": "Ramana",
+    "Writer": "Ramana",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzA5NDlkMWUtODRjMS00Y2EyLTlmMGMtZDViMmVjMTQyZDI5XkEyXkFqcGc@._V1_QL75_UY562_CR12,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1451409": {
+    "Title": "Pokkiri",
+    "Director": "Prabhu Deva",
+    "Writer": "Nagesh Bharadwaj, Prabhu Deva, Puri Jagannadh",
+    "Type": "movie",
+    "Genre": "Action, Crime, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTliNDg2MWQtZDEzYS00ZmU3LWFkYzktMGMzYWI2ZmYwNjJlXkEyXkFqcGc@._V1_QL75_UY562_CR29,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0959285": {
+    "Title": "Azhagiya Tamizh Magan",
+    "Director": "Bharathan",
+    "Writer": "Bharathan, S.K. Jeeva, Mohan Nair",
+    "Type": "movie",
+    "Genre": "Action, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDg3ODcyOGItMTRiYy00NzUxLWE4NTAtYzVmNGNlOTUwNTYwXkEyXkFqcGc@._V1_QL75_UY562_CR41,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1228931": {
+    "Title": "Kuruvi",
+    "Director": "Dharani",
+    "Writer": "Dharani, Babu Sivan",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWRhNDY5MTItYTY3Yy00ZDc0LTkyYmQtYzhkZWQ5N2MwYWQ0XkEyXkFqcGc@._V1_QL75_UX380_CR0,15,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1451763": {
+    "Title": "Villu",
+    "Director": "Prabhu Deva",
+    "Writer": "Rebel Ravi, A.C. Mughil, Prabhu Deva",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzdiZDlmZWYtNzFjZi00YWNhLWFlZTEtMTBlMjFiZjM2MzNkXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1570732": {
+    "Title": "Vettaikaaran",
+    "Director": "Babu Sivan",
+    "Writer": "Mayank Jain, Babu Sivan",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMGUzY2JkMjMtOTY4Ni00NjZjLWE3NDgtNTA0ZTQyMjhmN2FjXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1650433": {
+    "Title": "Sura",
+    "Director": "S.P. Rajkumar",
+    "Writer": "S.P. Rajkumar, Mayank Jain",
+    "Type": "movie",
+    "Genre": "Action, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2Q3NDYxNzgtYjgwNC00M2U3LWEzNTgtZjdhN2ZkNTVhODE2XkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1821478": {
+    "Title": "Kaavalan",
+    "Director": "Siddique, K.R. Gowri Shankar",
+    "Writer": "Guruvaran, Siddique, Gautam Siddharth",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDVkMWZmNGYtMGJjZS00ZjAwLTgzM2ItZGVjZTMxYmQzOThjXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt1965272": {
+    "Title": "Velayudham",
+    "Director": "Mohan Raja",
+    "Writer": "A.N. Balakrishnan, Mohan Raja, D. Suresh",
+    "Type": "movie",
+    "Genre": "Action",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmQ3Njg3NzQtMDdjNi00Mzc2LTg1ZTAtOGE1MzM5ZTc1ZGUwXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2180477": {
+    "Title": "Nanban",
+    "Director": "S. Shankar",
+    "Writer": "Rajkumar Hirani, Abhijat Joshi, Madhan Karky",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNWY4YThjYzYtNWVhMC00YzZkLWI2ZDktYzAzYzIwNDM5ZjY3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2187153": {
+    "Title": "Thuppakki",
+    "Director": "A.R. Murugadoss",
+    "Writer": "Mayank Jain, A.R. Murugadoss",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDhmMWI0OWEtNTY3My00MjcxLTgwNDItMTgzYmJkMWQyMzg0XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2617676": {
+    "Title": "Thalaivaa",
+    "Director": "A.L. Vijay",
+    "Writer": "A.L. Vijay",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2Y4Y2ExZTMtY2I5MS00NTdmLWE1ZmUtYWJiODI5OTJlNDdhXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2678948": {
+    "Title": "Jilla",
+    "Director": "R.T. Neason",
+    "Writer": "Mayank Jain, R.T. Neason",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDJjNTIxM2YtZGExYy00MTQzLTgyNzctZTRmZDMyMmM1ZGJmXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt3801314": {
+    "Title": "Kaththi",
+    "Director": "A.R. Murugadoss",
+    "Writer": "A.R. Murugadoss",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDFhNjI3M2ItYjRmMS00MzQ1LTgzYjktNjg1OGMzN2FkZGM1XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt3803860": {
+    "Title": "Puli",
+    "Director": "Chimbudeven",
+    "Writer": "Chimbudeven",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTkyMmFjYmQtODIwYS00MGZiLWI2MDItZDNhNjZmYjUwZjMzXkEyXkFqcGc@._V1_QL75_UY562_CR41,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt5440700": {
+    "Title": "Theri",
+    "Director": "Atlee",
+    "Writer": "Atlee, Ramanagirivasan, Rishabh Purohit",
+    "Type": "movie",
+    "Genre": "Action, Crime, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDBlNGEyZDAtZjFhYS00YWU2LWFkYzEtNTlmYTIxZjJhNzI3XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt6201292": {
+    "Title": "Bairavaa",
+    "Director": "Bharathan",
+    "Writer": "Bharathan, Mayank Jain",
+    "Type": "movie",
+    "Genre": "Action",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzhmOGM5YzUtMzBhZS00NTRkLTg0MjMtZThlNjkyMTljN2FiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt6485666": {
+    "Title": "Mersal",
+    "Director": "Atlee",
+    "Writer": "Atlee, Vijayendra Prasad, Ramanagirivasan",
+    "Type": "movie",
+    "Genre": "Action, Crime, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzQ3ZGJkMTUtMjU4YS00ZjkyLTg5YTItOGEwMjFhMDljOTQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt7715202": {
+    "Title": "Sarkar",
+    "Director": "A.R. Murugadoss",
+    "Writer": "Jayamohan, A.R. Murugadoss, Sai Prasad Pochampalli",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDUwNTE4OTgtOGVmZC00MzA0LWI2MGMtMDg0MDhkNWI4MDkyXkEyXkFqcGc@._V1_QL75_UY562_CR27,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt9260636": {
+    "Title": "Bigil",
+    "Director": "Atlee",
+    "Writer": "Atlee, Ramanagirivasan, Shanoor Mirza",
+    "Type": "movie",
+    "Genre": "Action, Drama, Sport",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTQ5ZDgwYzMtOTBjYi00NTQ5LWE2ZjUtZmM3MTk2OTcyMjliXkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt11998558": {
+    "Title": "Varisu",
+    "Director": "Vamshi Paidipally",
+    "Writer": "Vamshi Paidipally, Hari, Ahishor Solomon",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDM4NDBkNGEtNzI2Yi00ODkwLTliNzAtODkwMmRhNTEzZmVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt27487934": {
+    "Title": "The Greatest of All Time",
+    "Director": "Venkat Prabhu",
+    "Writer": "M Prasad Babu, Manivannan Balasubramaniam, JK Chandru",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTc5ZDEwZmUtOTJlOC00ZmFkLWJjMTEtYWI4YjE3N2EwYTE2XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt31945132": {
+    "Title": "Retro",
+    "Director": "Karthik Subbaraj",
+    "Writer": "Karthik Subbaraj",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmQ0ZTMzYTUtNjc2Yy00NWU5LWJiMDMtMDNjYmQyMzc4NTc2XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "Tamil, Telugu, Malayalam, Kannada"
+  },
+  "tt24226474": {
+    "Title": "Jigarthanda Double X",
+    "Director": "Karthik Subbaraj",
+    "Writer": "Karthik Subbaraj",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDc5YWJmNDEtOTY3Mi00ZGY0LWJlNDQtMDhkM2VkNjMzMTVlXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt12472554": {
+    "Title": "Mahaan",
+    "Director": "Karthik Subbaraj",
+    "Writer": "Srinivasan Elangovan, Karthik Subbaraj",
+    "Type": "movie",
+    "Genre": "Action, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTIwM2U3N2ItNThlYi00NWJkLThlZTQtMTZiODkzZTIwNjJiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt10661848": {
+    "Title": "Jagame Thandhiram",
+    "Director": "Karthik Subbaraj",
+    "Writer": "Nick Bain, K.N. Vijay Kumar, Karthik Subbaraj",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmQyZWJhMDYtYjU4Yy00OTgwLWE0MTktNmRkYTVlZGZmMmQ5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "Tamil, Telugu"
+  },
+  "tt8959820": {
+    "Title": "Petta",
+    "Director": "Karthik Subbaraj",
+    "Writer": "Karthik Subbaraj",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTZiM2EyOTAtNjk2OC00NmQxLThlY2YtNTliYTg4ZDRlMzA4XkEyXkFqcGc@._V1_QL75_UY562_CR55,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt3569782": {
+    "Title": "Jigarthanda",
+    "Director": "Karthik Subbaraj",
+    "Writer": "Karthik Subbaraj",
+    "Type": "movie",
+    "Genre": "Comedy, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2ViNmE5MGYtMTRiMS00YmU2LWIwYzItZWQzZTU5YjdhZmJjXkEyXkFqcGdeQXVyODIwMDI1NjM@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2585562": {
+    "Title": "Pizza",
+    "Director": "Karthik Subbaraj",
+    "Writer": "Prasath Ramar, Karthik Subbaraj",
+    "Type": "movie",
+    "Genre": "Horror, Mystery, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzUwNTE1MWUtN2M3Mi00MWExLTgxNGItNDE4NDEzNmFkOWJlXkEyXkFqcGc@._V1_QL75_UY562_CR61,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt11663228": {
+    "Title": "Jailer",
+    "Director": "Nelson Dilipkumar",
+    "Writer": "Manish Bhawan, Nelson Dilipkumar",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Crime",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDdiYjhmZGYtY2NmMi00MjMwLThlOGMtOTVkNzNjN2M2YmE1XkEyXkFqcGc@._V1_QL75_UX380_CR0,56,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt11301946": {
+    "Title": "Beast",
+    "Director": "Nelson Dilipkumar, Bhargavi Kalidas, M. Sivabalan",
+    "Writer": "Nelson Dilipkumar, Rajendra Sapre",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Crime",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjI4YTRjYjgtM2E5Ni00MmYyLTliNTYtMTViZjZkMGYyOTZmXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt11374902": {
+    "Title": "Doctor",
+    "Director": "Nelson Dilipkumar",
+    "Writer": "Nelson Dilipkumar, Surbhi Sehgal",
+    "Type": "movie",
+    "Genre": "Action, Comedy, Crime",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjAwOWU1OWItMmM1My00MmQ5LWE4YjQtYzRiOWEzOTA4NmNiXkEyXkFqcGc@._V1_QL75_UY562_CR44,0,380,562_.jpg",
+    "Language": "Tamil, Telugu"
+  },
+  "tt7986222": {
+    "Title": "Kolamavu Kokila",
+    "Director": "Nelson Dilipkumar",
+    "Writer": "Nelson Dilipkumar",
+    "Type": "movie",
+    "Genre": "Comedy, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTAzZTQ3ODItZmVlYS00OGY5LThmNDItMGNmYTkzNzNkYjUyXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt27441481": {
+    "Title": "Coolie",
+    "Director": "Lokesh Kanagaraj",
+    "Writer": "Chandhru Anbazhagan, Lokesh Kanagaraj",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDFlNjFlYjQtNzVmYy00MDgzLTk1NzMtZmUyZDFhOTRjZWRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt15654328": {
+    "Title": "Leo",
+    "Director": "Lokesh Kanagaraj",
+    "Writer": "Lokesh Kanagaraj, Rathna Kumar, Deeraj Vaidy",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTE3NmFjMGItZjliMy00ZDEwLTk2MDMtZmZiYTBjMDJjODI3XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt9179430": {
+    "Title": "Vikram",
+    "Director": "Lokesh Kanagaraj",
+    "Writer": "Lokesh Kanagaraj, Rathna Kumar",
+    "Type": "movie",
+    "Genre": "Action, Crime, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmViYjExY2UtMzZjOS00OGQ2LWEzNWYtNGYxY2NkY2RmMDE3XkEyXkFqcGc@._V1_QL75_UY562_CR14,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt10579952": {
+    "Title": "Master",
+    "Director": "Lokesh Kanagaraj",
+    "Writer": "Lokesh Kanagaraj, Pon Parthiban, Rathna Kumar",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzJhNDZhNTktZTU4MS00OWZiLWJlNTUtNDkzNzFjNjliNjBiXkEyXkFqcGc@._V1_QL75_UY562_CR19,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt9900782": {
+    "Title": "Kaithi",
+    "Director": "Lokesh Kanagaraj",
+    "Writer": "Lokesh Kanagaraj, Pon Parthiban, Sanjeev Tiwari",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDk2NWQyMjQtODlkYi00YTJjLTkxMGItMGU0ZDExODI3OWIxXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt5559528": {
+    "Title": "Maanagaram",
+    "Director": "Lokesh Kanagaraj",
+    "Writer": "Lokesh Kanagaraj, Karthik Yogi, Chandhru Anbazhagan",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOWZhOTcwZTktOWViYy00ZmY3LWE5OTgtM2JlZDhhNzg2OTBiXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt25434834": {
+    "Title": "Viduthalai Part 2",
+    "Director": "Vetrimaaran",
+    "Writer": "M.S. Manimaran, Thai.Kandasaamy, Vetrimaaran",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2ZjNTZjNWYtMDk2MC00YWFhLTg5MGEtMDM3OGIyMWI3YTA0XkEyXkFqcGc@._V1_QL75_UX380_CR0,14,380,562_.jpg",
+    "Language": "Tamil, Hindi"
+  },
+  "tt11396310": {
+    "Title": "Viduthalai: Part 1",
+    "Director": "Vetrimaaran",
+    "Writer": "Jayamohan, Vetrimaaran",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzFjYTE5MDctYzYwNS00MGQ3LThiMTgtZDgxMTJiYzlhYTdlXkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt9477520": {
+    "Title": "Asuran",
+    "Director": "Vetrimaaran",
+    "Writer": "M.S. Manimaran, Vetrimaaran, Suka",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjgyMGFlNmMtYzkzNy00ZjgyLTljNTItMTg4MmNjYWE5NDM4XkEyXkFqcGc@._V1_QL75_UX380_CR0,10,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt4991384": {
+    "Title": "Interrogation",
+    "Director": "Vetrimaaran",
+    "Writer": "Chandrakumar, Vetrimaaran",
+    "Type": "movie",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzBkYThlNDQtZTBkZS00YzYyLWExZjAtZDQ4NTEzMzIzNjA5XkEyXkFqcGc@._V1_QL75_UY562_CR16,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt1821317": {
+    "Title": "Aadukalam",
+    "Director": "Vetrimaaran",
+    "Writer": "Meghana Karthik, Vetrimaaran",
+    "Type": "movie",
+    "Genre": "Action, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTM1MWI2ZDQtMTlmYy00YjRiLTk2OGYtM2YzYzEwMGIyMGU5XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt2355791": {
+    "Title": "Polladhavan",
+    "Director": "Vetrimaaran",
+    "Writer": "Vetrimaaran",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjBjOTU0MDQtNTdjZi00MTIyLWEyYjUtODAxNmEzMGE3NGVkXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt6150900": {
+    "Title": "Interrogation",
+    "Director": "Vetri Maaran",
+    "Writer": "N/A",
+    "Type": "movie",
+    "Genre": "Crime, Drama",
+    "Poster": "N/A",
+    "Language": "Tamil"
+  },
+  "tt5959980": {
+    "Title": "Vada Chennai",
+    "Director": "Vetrimaaran",
+    "Writer": "Gautam Siddhartha, Vetrimaaran",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjE4ODM5MmMtODdlYy00NWRiLWJkOWQtNmQ2MGYzNGZlYmNkXkEyXkFqcGc@._V1_QL75_UY562_CR17,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt5556784": {
+    "Title": "Kodi",
+    "Director": "R.S. Durai Senthilkumar",
+    "Writer": "Mayank Jain, R.S. Durai Senthilkumar",
+    "Type": "movie",
+    "Genre": "Action, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDQ2ZTYwY2QtM2NkNy00MWNjLTkxMWQtNTI1NjNlMmQyODMyXkEyXkFqcGc@._V1_QL75_UY562_CR54,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt2872256": {
+    "Title": "Udhayam NH4",
+    "Director": "M.S. Manimaran",
+    "Writer": "Vetrimaaran",
+    "Type": "movie",
+    "Genre": "Action, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjM4M2MzOTAtOGE1My00NGE4LTkyODYtMzJiOGNlNzdhZDgyXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt3973410": {
+    "Title": "The Crow's Egg",
+    "Director": "M. Manikandan",
+    "Writer": "Anand Annamalai, M. Manikandan",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2I2ZDcyOTktNzNhMC00NDlhLTg1YWUtZGQ1NTQ3YThmYzg0XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Tamil"
+  },
+  "tt5013056": {
+    "Title": "Dunkirk",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan",
+    "Type": "movie",
+    "Genre": "Action, Drama, History",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTE0Mjg4MTMwMDZeQTJeQWpwZ15BbWU4MDAwMDQ1ODAy._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, French, German"
+  },
+  "tt6710474": {
+    "Title": "Everything Everywhere All at Once",
+    "Director": "Daniel Kwan, Daniel Scheinert",
+    "Writer": "Daniel Kwan, Daniel Scheinert",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOWNmMzAzZmQtNDQ1NC00Nzk5LTkyMmUtNGI2N2NkOWM4MzEyXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "Language": "English, Mandarin, Cantonese"
+  },
+  "tt2543164": {
+    "Title": "Arrival",
+    "Director": "Denis Villeneuve",
+    "Writer": "Eric Heisserer, Ted Chiang",
+    "Type": "movie",
+    "Genre": "Drama, Mystery, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTExMzU0ODcxNDheQTJeQWpwZ15BbWU4MDE1OTI4MzAy._V1_QL75_UX380_CR0,16,380,562_.jpg",
+    "Language": "English, Mandarin, Russian"
+  },
+  "tt1630029": {
+    "Title": "Avatar: The Way of Water",
+    "Director": "James Cameron",
+    "Writer": "James Cameron, Rick Jaffa, Amanda Silver",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNWI0Y2NkOWEtMmM2OC00MjQ3LWI1YzItZGQxYzQ3NzI4NWZmXkEyXkFqcGc@._V1_QL75_UY562_CR6,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt5052448": {
+    "Title": "Get Out",
+    "Director": "Jordan Peele",
+    "Writer": "Jordan Peele",
+    "Type": "movie",
+    "Genre": "Horror, Mystery, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjUxMDQwNjcyNl5BMl5BanBnXkFtZTgwNzcwMzc0MTI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Swahili"
+  },
+  "tt0099685": {
+    "Title": "GoodFellas",
+    "Director": "Martin Scorsese",
+    "Writer": "Nicholas Pileggi, Martin Scorsese",
+    "Type": "movie",
+    "Genre": "Biography, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BN2E5NzI2ZGMtY2VjNi00YTRjLWI1MDUtZGY5OWU1MWJjZjRjXkEyXkFqcGc@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "Language": "English, Italian, Hebrew, Yiddish"
+  },
+  "tt3659388": {
+    "Title": "The Martian",
+    "Director": "Ridley Scott",
+    "Writer": "Drew Goddard, Andy Weir",
+    "Type": "movie",
+    "Genre": "Adventure, Drama, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTc2MTQ3MDA1Nl5BMl5BanBnXkFtZTgwODA3OTI4NjE@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "Language": "English, Mandarin"
+  },
+  "tt0120815": {
+    "Title": "Saving Private Ryan",
+    "Director": "Steven Spielberg",
+    "Writer": "Robert Rodat",
+    "Type": "movie",
+    "Genre": "Drama, War",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZGZhZGQ1ZWUtZTZjYS00MDJhLWFkYjctN2ZlYjE5NWYwZDM2XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English, French, German, Czech"
+  },
+  "tt17526714": {
+    "Title": "The Substance",
+    "Director": "Coralie Fargeat",
+    "Writer": "Coralie Fargeat",
+    "Type": "movie",
+    "Genre": "Drama, Horror, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDQ1NGE5MGMtYzdlZC00ODExLWJlMDMtNWU4NjA5OWYwMDEwXkEyXkFqcGc@._V1_QL75_UY562_CR2,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt7131622": {
+    "Title": "Once Upon a Time in... Hollywood",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzMzNmViNjYtN2ViNi00NDM3LWFlMmItNDYyMGIzY2EzZjE2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Italian, Spanish, German"
+  },
+  "tt28607951": {
+    "Title": "Anora",
+    "Director": "Sean Baker",
+    "Writer": "Sean Baker",
+    "Type": "movie",
+    "Genre": "Comedy, Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYThiN2M0NTItODRmNC00NDhlLWFiYTgtMWM2YTEyYzI3ZTY1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Russian, Armenian"
+  },
+  "tt0120338": {
+    "Title": "Titanic",
+    "Director": "James Cameron",
+    "Writer": "James Cameron",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "Language": "English, Swedish, Italian, French"
+  },
+  "tt0499549": {
+    "Title": "Avatar",
+    "Director": "James Cameron",
+    "Writer": "James Cameron",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDEzMmQwZjctZWU2My00MWNlLWE0NjItMDJlYTRlNGJiZjcyXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt16311594": {
+    "Title": "F1: The Movie",
+    "Director": "Joseph Kosinski",
+    "Writer": "Joseph Kosinski, Ehren Kruger",
+    "Type": "movie",
+    "Genre": "Drama, Sport",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGI0MDI4NjEtOWU3ZS00ODQyLWFhYTgtNGYxM2ZkM2Q2YjE3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Spanish, German, Italian"
+  },
+  "tt1160419": {
+    "Title": "Dune",
+    "Director": "Denis Villeneuve",
+    "Writer": "Jon Spaihts, Denis Villeneuve, Eric Roth",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNWIyNmU5MGYtZDZmNi00ZjAwLWJlYjgtZTc0ZGIxMDE4ZGYwXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English, Mandarin"
+  },
+  "tt29567915": {
+    "Title": "Nuremberg",
+    "Director": "James Vanderbilt",
+    "Writer": "James Vanderbilt, Jack El-Hai",
+    "Type": "movie",
+    "Genre": "Biography, Drama, History",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMWUzODNkYWUtMmMzOC00NzZjLTlkMTctOTkwM2I2ZWI1MTlmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, German"
+  },
+  "tt0116629": {
+    "Title": "Independence Day",
+    "Director": "Roland Emmerich",
+    "Writer": "Dean Devlin, Roland Emmerich",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOGMwN2UwZjEtYjFjMi00ZDA1LWJlYTQtMjA1MTYxMzIyNTdiXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt30144839": {
+    "Title": "One Battle After Another",
+    "Director": "Paul Thomas Anderson",
+    "Writer": "Paul Thomas Anderson, Thomas Pynchon",
+    "Type": "movie",
+    "Genre": "Crime, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzBkZmQ0NjMtNTZlMy00ZjdlLTg5ODUtYWFlNGM0YzE3MTg0XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt12300742": {
+    "Title": "Bugonia",
+    "Director": "Yorgos Lanthimos",
+    "Writer": "Will Tracy, Jang Joon-hwan",
+    "Type": "movie",
+    "Genre": "Comedy, Crime, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzIzNWQxMjEtZmQ3MS00OTk2LWFlZjktZDUyYWRkM2M3NWVlXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt34384661": {
+    "Title": "Godzilla Minus Zero",
+    "Director": "Takashi Yamazaki",
+    "Writer": "Takashi Yamazaki",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNWUyMDY0NWQtMjI2Zi00YjMwLTkwYmItZDk1MGI5MjEzODQxXkEyXkFqcGc@._V1_QL75_UY562_CR10,0,380,562_.jpg",
+    "Language": "Japanese"
+  },
+  "tt5950044": {
+    "Title": "Superman",
+    "Director": "James Gunn",
+    "Writer": "James Gunn, Jerry Siegel, Joe Shuster",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOGMwZGJiM2EtMzEwZC00YTYzLWIxNzYtMmJmZWNlZjgxZTMwXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt31193180": {
+    "Title": "Sinners",
+    "Director": "Ryan Coogler",
+    "Writer": "Ryan Coogler",
+    "Type": "movie",
+    "Genre": "Horror",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjIwZWY4ZDEtMmIxZS00NDA4LTg4ZGMtMzUwZTYyNzgxMzk5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Chinese"
+  },
+  "tt7846844": {
+    "Title": "Enola Holmes",
+    "Director": "Harry Bradbeer",
+    "Writer": "Jack Thorne, Nancy Springer, Arthur Conan Doyle",
+    "Type": "movie",
+    "Genre": "Adventure, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTRlYmI1NTMtYTVkYi00MjJkLWE3ZGItOThkYTdhNzBhMThhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0816692": {
+    "Title": "Interstellar",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan",
+    "Type": "movie",
+    "Genre": "Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt8036976": {
+    "Title": "Send Help",
+    "Director": "Sam Raimi",
+    "Writer": "Damian Shannon, Mark Swift",
+    "Type": "movie",
+    "Genre": "Adventure, Horror, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTgxOWY5NTMtYjdiNi00NTIyLTkwMTQtMWNjM2IzYTU0ODgyXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt32273171": {
+    "Title": "The Death of Robin Hood",
+    "Director": "Michael Sarnoski",
+    "Writer": "Michael Sarnoski",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTRmNzlmZjEtYjkzMC00MmNjLThiOGYtZjM5MjFiZDQyM2IwXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt3521164": {
+    "Title": "Moana",
+    "Director": "Ron Clements, Don Hall, John Musker",
+    "Writer": "Jared Bush, Ron Clements, John Musker",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjI4MzU5NTExNF5BMl5BanBnXkFtZTgwNzY1MTEwMDI@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, French"
+  },
+  "tt1757678": {
+    "Title": "Avatar: Fire and Ash",
+    "Director": "James Cameron",
+    "Writer": "James Cameron, Rick Jaffa, Amanda Silver",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDYxY2I1OGMtN2Y4MS00ZmU1LTgyNDAtODA0MzAyYjI0N2Y2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt27543632": {
+    "Title": "The Housemaid",
+    "Director": "Paul Feig",
+    "Writer": "Rebecca Sonnenshine, Freida McFadden",
+    "Type": "movie",
+    "Genre": "Drama, Mystery, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjZiYjg3YzEtZTkwOS00MWYzLTgxODctNmNhMWU2MTI2YmVjXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Italian"
+  },
+  "tt26657236": {
+    "Title": "Backrooms",
+    "Director": "Kane Parsons",
+    "Writer": "Will Soodik, Kane Parsons",
+    "Type": "movie",
+    "Genre": "Horror, Sci-Fi, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzQyYjZmMjctMzIyZi00MDI0LWJhNGQtMzQ3MTFlNDgwNGM5XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Portuguese, Turkish, Arabic, Japanese"
+  },
+  "tt32565993": {
+    "Title": "The Sheep Detectives",
+    "Director": "Kyle Balda",
+    "Writer": "Craig Mazin, Leonie Swann",
+    "Type": "movie",
+    "Genre": "Comedy, Family, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTFmZWI4YmMtNmQ0ZC00ZGQwLTk1OWEtZjAyZmIzOGY0MGFiXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt33764258": {
+    "Title": "The Odyssey",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan, Homer",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTcyNmJlZmQtNDUwYy00NDBjLTg1NGQtYTY2Y2UxMWM3NmI1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Greek"
+  },
+  "tt37287335": {
+    "Title": "Obsession",
+    "Director": "Curry Barker",
+    "Writer": "Curry Barker",
+    "Type": "movie",
+    "Genre": "Horror, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzc1NWUwMDgtNGZlMS00ZmYzLWIzMzktNmMxMmY1MTUzNWExXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0290978": {
+    "Title": "The Office",
+    "Director": "N/A",
+    "Writer": "Ricky Gervais, Stephen Merchant",
+    "Type": "series",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTk4MjNjODctNDgyZC00NDhkLWE1OGQtMjA3M2FlMDVjMjkzXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt3526078": {
+    "Title": "Schitt's Creek",
+    "Director": "N/A",
+    "Writer": "Dan Levy, Eugene Levy",
+    "Type": "series",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODk2Nzg4OWYtODczMy00NWRkLTg5ODQtZTU1ZGRhMzRhZGZhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt1190634": {
+    "Title": "The Boys",
+    "Director": "N/A",
+    "Writer": "Eric Kripke",
+    "Type": "series",
+    "Genre": "Action, Comedy, Crime",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjU4OWNiYzQtMzc1NS00NjZlLTgyYTctZWY4ZmEzMTkxYjA4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt10048342": {
+    "Title": "The Queen's Gambit",
+    "Director": "N/A",
+    "Writer": "Scott Frank, Allan Scott",
+    "Type": "series",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmRlNjQxNWQtMjk1OS00N2QxLTk0YWQtMzRhYjY5YTFhNjMxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, French, Spanish, Russian"
+  },
+  "tt4158110": {
+    "Title": "Mr. Robot",
+    "Director": "N/A",
+    "Writer": "Sam Esmail",
+    "Type": "series",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTg4NTBiZDAtZTc0YS00NzZlLTg4Y2ItNGQ3M2ZlMDM5MWQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Swedish, Danish, Chinese, Persian, Spanish, Samoan, Arabic, German"
+  },
+  "tt0487831": {
+    "Title": "The IT Crowd",
+    "Director": "N/A",
+    "Writer": "N/A",
+    "Type": "series",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzkwNjJhZWYtZTRiNi00YWYzLTg3MzMtN2Y3OTllZmFmYTg0XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt4574334": {
+    "Title": "Stranger Things",
+    "Director": "N/A",
+    "Writer": "Matt Duffer, Ross Duffer",
+    "Type": "series",
+    "Genre": "Drama, Fantasy, Horror",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjEzMDAxOTUyMV5BMl5BanBnXkFtZTgwNzAxMzYzOTE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt15435876": {
+    "Title": "The Penguin",
+    "Director": "N/A",
+    "Writer": "Lauren LeFranc",
+    "Type": "series",
+    "Genre": "Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYmU3MzYzOWEtOTdkZi00YzA1LTliMzQtNDdiZDBjY2FiNmFlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt2788316": {
+    "Title": "Shogun",
+    "Director": "N/A",
+    "Writer": "James Clavell (based on the novel by)",
+    "Type": "series",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmJkMDRjYzEtMWI3Ny00OWE3LWJlNTItMGQ1MTQzMzc3NDY5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "Japanese, English"
+  },
+  "tt0096657": {
+    "Title": "Mr. Bean",
+    "Director": "N/A",
+    "Writer": "Rowan Atkinson, Richard Curtis",
+    "Type": "series",
+    "Genre": "Comedy, Family",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZmY2OGQ4MTAtYTRkMy00NmYxLThlZTktOGE1NTRmNDVlZmI4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt3322312": {
+    "Title": "Daredevil",
+    "Director": "N/A",
+    "Writer": "Drew Goddard",
+    "Type": "series",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODcwOTg2MDE3NF5BMl5BanBnXkFtZTgwNTUyNTY1NjM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Spanish, Mandarin, Japanese, Russian"
+  },
+  "tt1266020": {
+    "Title": "Parks and Recreation",
+    "Director": "N/A",
+    "Writer": "Greg Daniels, Michael Schur",
+    "Type": "series",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDlhMzAwNTAtNTk2NS00MTdkLWE3ZWYtMDU0MTFiYmU2ZTc0XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0773262": {
+    "Title": "Dexter",
+    "Director": "N/A",
+    "Writer": "James Manos Jr.",
+    "Type": "series",
+    "Genre": "Crime, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTE5ZGI2N2UtYmFiMi00ZGIxLWI1ZTMtYWJkZDYxNDZiOTQwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt5788792": {
+    "Title": "The Marvelous Mrs. Maisel",
+    "Director": "Amy Sherman-Palladino",
+    "Writer": "Amy Sherman-Palladino",
+    "Type": "series",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjM3MmFjMzYtMGNiYi00MDZmLTlkM2MtNzI3MDg1MzUwYWY2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt11280740": {
+    "Title": "Severance",
+    "Director": "N/A",
+    "Writer": "Dan Erickson",
+    "Type": "series",
+    "Genre": "Drama, Mystery, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDI5YzJhODQtMzQyNy00YWNmLWIxMjUtNDBjNjA5YWRjMzExXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0367279": {
+    "Title": "Arrested Development",
+    "Director": "N/A",
+    "Writer": "Mitchell Hurwitz",
+    "Type": "series",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzA1NzBiMzUtZTA1Zi00YTVjLTkxZWYtZTIyYzFhMzVjZmQ1XkEyXkFqcGc@._V1_QL75_UY562_CR8,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0412142": {
+    "Title": "House",
+    "Director": "N/A",
+    "Writer": "David Shore",
+    "Type": "series",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjgxYjAwNmMtYTAwZC00YmQxLWJlOTMtMWM0NGJmNDE0YmI2XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0804503": {
+    "Title": "Mad Men",
+    "Director": "N/A",
+    "Writer": "Matthew Weiner",
+    "Type": "series",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTNjNjc5OWQtYjMxNC00MzEwLWIxM2UtNjU3NzhkNjZmNGI3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt5687612": {
+    "Title": "Fleabag",
+    "Director": "N/A",
+    "Writer": "Phoebe Waller-Bridge",
+    "Type": "series",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjA4MzU5NzQxNV5BMl5BanBnXkFtZTgwOTg3MDA5NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt1606375": {
+    "Title": "Downton Abbey",
+    "Director": "N/A",
+    "Writer": "Julian Fellowes",
+    "Type": "series",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzgzNDVjNjgtNzQxZS00N2E2LTkxNjgtNjIzMGZiM2UwYWQ2XkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt6741278": {
+    "Title": "Invincible",
+    "Director": "N/A",
+    "Writer": "Robert Kirkman, Ryan Ottley, Cory Walker",
+    "Type": "series",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZGM5MmM2ZDAtMzBjNS00NjMxLWE4ZTMtNzFjMWMxYzU2ZThjXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt16026746": {
+    "Title": "X-Men '97",
+    "Director": "N/A",
+    "Writer": "Beau DeMayo",
+    "Type": "series",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt5753856": {
+    "Title": "Dark",
+    "Director": "N/A",
+    "Writer": "Baran bo Odar, Jantje Friese",
+    "Type": "series",
+    "Genre": "Crime, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "German, English, German Sign Language"
+  },
+  "tt2442560": {
+    "Title": "Peaky Blinders",
+    "Director": "N/A",
+    "Writer": "Steven Knight",
+    "Type": "series",
+    "Genre": "Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOGM0NGY3ZmItOGE2ZC00OWIxLTk0N2EtZWY4Yzg3ZDlhNGI3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Romanian, Irish Gaelic, Italian, Yiddish, French"
+  },
+  "tt2085059": {
+    "Title": "Black Mirror",
+    "Director": "N/A",
+    "Writer": "Charlie Brooker",
+    "Type": "series",
+    "Genre": "Crime, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODcxMWI2NDMtYTc3NC00OTZjLWFmNmUtM2NmY2I1ODkxYzczXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt2707408": {
+    "Title": "Narcos",
+    "Director": "N/A",
+    "Writer": "Carlo Bernard, Chris Brancato, Doug Miro",
+    "Type": "series",
+    "Genre": "Biography, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzQwOTcwMzIwN15BMl5BanBnXkFtZTgwMjYxMTA0NjE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt3530232": {
+    "Title": "Last Week Tonight with John Oliver",
+    "Director": "N/A",
+    "Writer": "John Oliver",
+    "Type": "series",
+    "Genre": "Comedy, News, Talk-Show",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDM5YzVhYWYtMjUzMy00OTBhLThhYzAtNjEzN2IwMzk4ZWVlXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0472954": {
+    "Title": "It's Always Sunny in Philadelphia",
+    "Director": "N/A",
+    "Writer": "Rob Mac, Glenn Howerton",
+    "Type": "series",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjkxZWUzNGEtNWFjZi00MDJmLWI2ODctMDRiZTdhY2RiNmZkXkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0108778": {
+    "Title": "Friends",
+    "Director": "N/A",
+    "Writer": "David Crane, Marta Kauffman",
+    "Type": "series",
+    "Genre": "Comedy, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTU2YmM5ZjctOGVlMC00YTczLTljM2MtYjhlNGI5YWMyZjFkXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English, Spanish, Italian, French, Dutch, Hebrew"
+  },
+  "tt2802850": {
+    "Title": "Fargo",
+    "Director": "N/A",
+    "Writer": "Noah Hawley",
+    "Type": "series",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjMzMTIzMTUwN15BMl5BanBnXkFtZTgwNjE0NTg0MTE@._V1_QL75_UX380_CR0,3,380,562_.jpg",
+    "Language": "English, German, Korean, Spanish, American Sign Language, French, Ukrainian, Hebrew, Russian"
+  },
+  "tt2356777": {
+    "Title": "True Detective",
+    "Director": "N/A",
+    "Writer": "Nic Pizzolatto, Issa López",
+    "Type": "series",
+    "Genre": "Crime, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjgwYzA1NWMtNDYyZi00ZGQyLWI5NTktMDYwZjE2OTIwZWEwXkEyXkFqcGc@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt4934214": {
+    "Title": "Taskmaster",
+    "Director": "N/A",
+    "Writer": "N/A",
+    "Type": "series",
+    "Genre": "Comedy, Game-Show",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BY2RmNmM1YzAtOWJlMi00NTdiLWEwN2MtNDliNGI3NmUxMTk3XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt33043892": {
+    "Title": "Dexter: Resurrection",
+    "Director": "N/A",
+    "Writer": "Clyde Phillips",
+    "Type": "series",
+    "Genre": "Crime, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMWFmZDE2OTktOWY1Yi00ZTBiLWE3NWUtMzdmNTM1ZmQ0ZGQzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt12392504": {
+    "Title": "Scam 1992: The Harshad Mehta Story",
+    "Director": "N/A",
+    "Writer": "N/A",
+    "Type": "series",
+    "Genre": "Biography, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGRkOTVjODgtNTBmZS00MDQ3LWE3ZjQtM2ZiNDQ3OWJkMjM2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "Hindi"
+  },
+  "tt0386676": {
+    "Title": "The Office",
+    "Director": "N/A",
+    "Writer": "Greg Daniels",
+    "Type": "series",
+    "Genre": "Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjQwYzBlYzUtZjhhOS00ZDQ0LWE0NzAtYTk4MjgzZTNkZWEzXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Spanish, German, French"
+  },
+  "tt3032476": {
+    "Title": "Better Call Saul",
+    "Director": "N/A",
+    "Writer": "Vince Gilligan, Peter Gould",
+    "Type": "series",
+    "Genre": "Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTAxOTQ0MjUzMzJeQTJeQWpwZ15BbWU4MDY0NTAxNzMx._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Spanish, Vietnamese"
+  },
+  "tt0103359": {
+    "Title": "Batman: The Animated Series",
+    "Director": "N/A",
+    "Writer": "Bill Finger, Carmine Infantino, Robert Kanigher",
+    "Type": "series",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjM2NjMwMjctZmMxZi00ZTRiLWI1NTItZDc4YTc4YWI2NTRjXkEyXkFqcGc@._V1_QL75_UY562_CR7,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt1475582": {
+    "Title": "Sherlock",
+    "Director": "N/A",
+    "Writer": "Mark Gatiss, Steven Moffat",
+    "Type": "series",
+    "Genre": "Crime, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjRhZDdjMDYtMTg5Yy00NGI4LWI3ZDgtYjNkNDc4MzJkNDRjXkEyXkFqcGc@._V1_QL75_UY562_CR22,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0944947": {
+    "Title": "Game of Thrones",
+    "Director": "N/A",
+    "Writer": "David Benioff, D.B. Weiss",
+    "Type": "series",
+    "Genre": "Drama, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGYxOGJkMjItZjVkZC00OGEzLWExNjktOTZmNGZhZmRlMTk2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0417299": {
+    "Title": "Avatar: The Last Airbender",
+    "Director": "N/A",
+    "Writer": "Michael Dante DiMartino, Bryan Konietzko",
+    "Type": "series",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDMwMThjYWYtY2Q2OS00OGM2LTlkODQtNDJlZTZmMjAyYmFhXkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0306414": {
+    "Title": "The Wire",
+    "Director": "N/A",
+    "Writer": "David Simon",
+    "Type": "series",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjIxZTMwZmUtOTUzYS00YmU2LWJhNDAtNzA2NDg0NDA0MjVkXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Greek, Mandarin, Spanish"
+  },
+  "tt7366338": {
+    "Title": "Chernobyl",
+    "Director": "N/A",
+    "Writer": "Craig Mazin",
+    "Type": "series",
+    "Genre": "Drama, History, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzU0OTI4YTQtNGQ1ZS00ZjA4LTg3MTMtZjkyZWNjN2RiZDJmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Russian, Ukrainian"
+  },
+  "tt3417422": {
+    "Title": "Drishyam",
+    "Director": "Jeethu Joseph",
+    "Writer": "Jeethu Joseph",
+    "Type": "movie",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2MwMjNlNjctYjA2ZS00ZDA4LWJmNTYtODg5NDY1YzQzZDg2XkEyXkFqcGc@._V1_SX300.jpg",
+    "Language": "Malayalam"
+  },
+  "tt3170832": {
+    "Title": "Room",
+    "Director": "Lenny Abrahamson",
+    "Writer": "Emma Donoghue",
+    "Type": "movie",
+    "Genre": "Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjE4NzgzNzEwMl5BMl5BanBnXkFtZTgwMTMzMDE0NjE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0317705": {
+    "Title": "The Incredibles",
+    "Director": "Brad Bird",
+    "Writer": "Brad Bird",
+    "Type": "movie",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTY5OTU0OTc2NV5BMl5BanBnXkFtZTcwMzU4MDcyMQ@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, French, German, Italian, Portuguese, Russian"
+  },
+  "tt26548265": {
+    "Title": "Maharaja",
+    "Director": "R. Nandhakumar, Nithilan Saminathan, T. Suresh",
+    "Writer": "T. Ajay Adithyan, Anil CR, Shahfaizal Chanbasha",
+    "Type": "movie",
+    "Genre": "Action, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTFlMTIxOGItZTk0Zi00MTk2LWJiM2UtMzlhZWYzNjQ4N2Y3XkEyXkFqcGc@._V1_QL75_UY562_CR21,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt15097216": {
+    "Title": "Jai Bhim",
+    "Director": "T.J. Gnanavel",
+    "Writer": "T.J. Gnanavel, Rajendra Sapre",
+    "Type": "movie",
+    "Genre": "Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZjEyNDIzNmEtMjdkYS00ZDAwLTljOWYtNDRhYTVhYTlmOTk1XkEyXkFqcGc@._V1_QL75_UY562_CR35,0,380,562_.jpg",
+    "Language": "Tamil"
+  },
+  "tt0325980": {
+    "Title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "Director": "Gore Verbinski",
+    "Writer": "Ted Elliott, Terry Rossio, Stuart Beattie",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDhlMzEyNzItMTA5Mi00YWRhLThlNTktYTQyMTA0MDIyNDEyXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt3315342": {
+    "Title": "Logan",
+    "Director": "James Mangold",
+    "Writer": "James Mangold, Scott Frank, Michael Green",
+    "Type": "movie",
+    "Genre": "Action, Drama, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2JjODdkMGMtNmY2YS00OGM2LThiY2YtZGYyNzE4Nzc2ODA0XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt1950186": {
+    "Title": "Ford v Ferrari",
+    "Director": "James Mangold",
+    "Writer": "Jez Butterworth, John-Henry Butterworth, Jason Keller",
+    "Type": "movie",
+    "Genre": "Action, Biography, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTBjNTEyNjYtYjdkNi00YzE5LTljYzUtZjVlYmYwZmJmZWYxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Italian, French, Japanese"
+  },
+  "tt10872600": {
+    "Title": "Spider-Man: No Way Home",
+    "Director": "Jon Watts",
+    "Writer": "Chris McKenna, Erik Sommers, Stan Lee",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMmFiZGZjMmEtMTA0Ni00MzA2LTljMTYtZGI2MGJmZWYzZTQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Tagalog"
+  },
+  "tt2267998": {
+    "Title": "Gone Girl",
+    "Director": "David Fincher",
+    "Writer": "Gillian Flynn",
+    "Type": "movie",
+    "Genre": "Drama, Mystery, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTk0MDQ3MzAzOV5BMl5BanBnXkFtZTgwNzU1NzE3MjE@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0198781": {
+    "Title": "Monsters, Inc.",
+    "Director": "Pete Docter, David Silverman, Lee Unkrich",
+    "Writer": "Pete Docter, Jill Culton, Jeff Pidgeon",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTY1NTI0ODUyOF5BMl5BanBnXkFtZTgwNTEyNjQ0MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0892769": {
+    "Title": "How to Train Your Dragon",
+    "Director": "Dean DeBlois, Chris Sanders",
+    "Writer": "William Davies, Dean DeBlois, Chris Sanders",
+    "Type": "movie",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjA5NDQyMjc2NF5BMl5BanBnXkFtZTcwMjg5ODcyMw@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt2024544": {
+    "Title": "12 Years a Slave",
+    "Director": "Steve McQueen",
+    "Writer": "John Ridley, Solomon Northup",
+    "Type": "movie",
+    "Genre": "Biography, Drama, History",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjExMTEzODkyN15BMl5BanBnXkFtZTcwNTU4NTc4OQ@@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0382932": {
+    "Title": "Ratatouille",
+    "Director": "Brad Bird, Jan Pinkava",
+    "Writer": "Brad Bird, Jan Pinkava, Jim Capobianco",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTMzODU0NTkxMF5BMl5BanBnXkFtZTcwMjQ4MzMzMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, French"
+  },
+  "tt0405159": {
+    "Title": "Million Dollar Baby",
+    "Director": "Clint Eastwood",
+    "Writer": "Paul Haggis, F.X. Toole",
+    "Type": "movie",
+    "Genre": "Drama, Sport",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTkxNzA1NDQxOV5BMl5BanBnXkFtZTcwNTkyMTIzMw@@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English, Irish Gaelic, German"
+  },
+  "tt1392190": {
+    "Title": "Mad Max: Fury Road",
+    "Director": "George Miller",
+    "Writer": "George Miller, Brendan McCarthy, Nick Lathouris",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDRkODJhOTgtOTc1OC00NTgzLTk4NjItNDgxZDY4YjlmNDY2XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Russian"
+  },
+  "tt2119532": {
+    "Title": "Hacksaw Ridge",
+    "Director": "Mel Gibson",
+    "Writer": "Robert Schenkkan, Andrew Knight",
+    "Type": "movie",
+    "Genre": "Biography, Drama, History",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjQ1NjM3MTUxNV5BMl5BanBnXkFtZTgwMDc5MTY5OTE@._V1_QL75_UX380_CR0,12,380,562_.jpg",
+    "Language": "English, Japanese"
+  },
+  "tt29623480": {
+    "Title": "The Wild Robot",
+    "Director": "Chris Sanders",
+    "Writer": "Chris Sanders, Peter Brown",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Family",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWNiZjVlZTUtNGUwYi00MjJmLTg2MDctNWEzYTJiMzY1ODc4XkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "Language": "English, German, French, Spanish, Swahili, Japanese"
+  },
+  "tt1201607": {
+    "Title": "Harry Potter and the Deathly Hallows: Part 2",
+    "Director": "David Yates",
+    "Writer": "Steve Kloves, J.K. Rowling",
+    "Type": "movie",
+    "Genre": "Adventure, Family, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTA1Mzc2N2ItZWRiNS00MjQzLTlmZDQtMjU0NmY1YWRkMGQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Latin"
+  },
+  "tt0097165": {
+    "Title": "Dead Poets Society",
+    "Director": "Peter Weir",
+    "Writer": "Tom Schulman",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDYwNGVlY2ItMWYxMS00YjZiLWE5MTAtYWM5NWQ2ZWJjY2Q3XkEyXkFqcGc@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English, Latin, French"
+  },
+  "tt0264464": {
+    "Title": "Catch Me If You Can",
+    "Director": "Steven Spielberg",
+    "Writer": "Frank Abagnale Jr., Stan Redding, Jeff Nathanson",
+    "Type": "movie",
+    "Genre": "Biography, Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTY5MzYzNjc5NV5BMl5BanBnXkFtZTYwNTUyNTc2._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, French"
+  },
+  "tt0266543": {
+    "Title": "Finding Nemo",
+    "Director": "Andrew Stanton, Lee Unkrich",
+    "Writer": "Andrew Stanton, Bob Peterson, David Reynolds",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTc5NjExNTA5OV5BMl5BanBnXkFtZTYwMTQ0ODY2._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0268978": {
+    "Title": "A Beautiful Mind",
+    "Director": "Ron Howard",
+    "Writer": "Akiva Goldsman, Sylvia Nasar",
+    "Type": "movie",
+    "Genre": "Biography, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjgzNjFkMmItOGJhNi00NWM3LWJlYTUtNDExMGQ3ZTI3NjJkXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt1745960": {
+    "Title": "Top Gun: Maverick",
+    "Director": "Joseph Kosinski",
+    "Writer": "Ehren Kruger, Eric Warren Singer, Christopher McQuarrie",
+    "Type": "movie",
+    "Genre": "Action, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDBkZDNjMWEtOTdmMi00NmExLTg5MmMtNTFlYTJlNWY5YTdmXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt1392214": {
+    "Title": "Prisoners",
+    "Director": "Denis Villeneuve",
+    "Writer": "Aaron Guzikowski",
+    "Type": "movie",
+    "Genre": "Crime, Drama, Mystery",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTg0NTIzMjQ1NV5BMl5BanBnXkFtZTcwNDc3MzM5OQ@@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0477348": {
+    "Title": "No Country for Old Men",
+    "Director": "Ethan Coen, Joel Coen",
+    "Writer": "Joel Coen, Ethan Coen, Cormac McCarthy",
+    "Type": "movie",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjA5Njk3MjM4OV5BMl5BanBnXkFtZTcwMTc5MTE1MQ@@._V1_QL75_UY562_CR1,0,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt0112641": {
+    "Title": "Casino",
+    "Director": "Martin Scorsese",
+    "Writer": "Nicholas Pileggi, Martin Scorsese",
+    "Type": "movie",
+    "Genre": "Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDRlZWZjZjYtYzY2NS00ZWVjLTkwYzAtZTA2ZDAzMGRiYmYwXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt12042730": {
+    "Title": "Project Hail Mary",
+    "Director": "Phil Lord, Christopher Miller",
+    "Writer": "Drew Goddard, Andy Weir",
+    "Type": "movie",
+    "Genre": "Adventure, Comedy, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTkwNzJiYTctNzI3NC00NjE1LTlhYjktY2Q5MTdmMWFmNzcxXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Chinese"
+  },
+  "tt0167404": {
+    "Title": "The Sixth Sense",
+    "Director": "M. Night Shyamalan",
+    "Writer": "M. Night Shyamalan",
+    "Type": "movie",
+    "Genre": "Drama, Mystery, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZWQ2OTY0M2UtMTQxNC00MmIzLTllNDQtNDQ0MTQyYzI2M2ZiXkEyXkFqcGc@._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "Language": "English, Latin, Spanish"
+  },
+  "tt0075314": {
+    "Title": "Taxi Driver",
+    "Director": "Martin Scorsese",
+    "Writer": "Paul Schrader",
+    "Type": "movie",
+    "Genre": "Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZDNhMGYwM2UtMTdlZS00MGQ1LWI2YzAtODY5YWI1MjYyNzRmXkEyXkFqcGc@._V1_QL75_UX380_CR0,7,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt0107290": {
+    "Title": "Jurassic Park",
+    "Director": "Steven Spielberg",
+    "Writer": "Michael Crichton, David Koepp",
+    "Type": "movie",
+    "Genre": "Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt0372784": {
+    "Title": "Batman Begins",
+    "Director": "Christopher Nolan",
+    "Writer": "Bob Kane, David S. Goyer, Christopher Nolan",
+    "Type": "movie",
+    "Genre": "Crime",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzA2NDQzZDEtNDU5Ni00YTlkLTg2OWEtYmQwM2Y1YTBjMjFjXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Mandarin"
+  },
+  "tt15398776": {
+    "Title": "Oppenheimer",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan, Kai Bird, Martin Sherwin",
+    "Type": "movie",
+    "Genre": "Biography, Drama, History",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BN2JkMDc5MGQtZjg3YS00NmFiLWIyZmQtZTJmNTM5MjVmYTQ4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, German, Italian, Dutch"
+  },
+  "tt1130884": {
+    "Title": "Shutter Island",
+    "Director": "Martin Scorsese",
+    "Writer": "Laeta Kalogridis, Dennis Lehane",
+    "Type": "movie",
+    "Genre": "Mystery, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BN2FjNWExYzEtY2YzOC00YjNlLTllMTQtNmIwM2Q1YzBhOWM1XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, German"
+  },
+  "tt5074352": {
+    "Title": "Dangal",
+    "Director": "Nitesh Tiwari",
+    "Writer": "Piyush Gupta, Shreyas Jain, Nikhil Mehrotra",
+    "Type": "movie",
+    "Genre": "Action, Biography, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTQ4MzQzMzM2Nl5BMl5BanBnXkFtZTgwMTQ1NzU3MDI@._V1_QL75_UY562_CR11,0,380,562_.jpg",
+    "Language": "Hindi, English"
+  },
+  "tt0120382": {
+    "Title": "The Truman Show",
+    "Director": "Peter Weir",
+    "Writer": "Andrew Niccol",
+    "Type": "movie",
+    "Genre": "Comedy, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0993846": {
+    "Title": "The Wolf of Wall Street",
+    "Director": "Martin Scorsese",
+    "Writer": "Terence Winter, Jordan Belfort",
+    "Type": "movie",
+    "Genre": "Biography, Comedy, Crime",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, French"
+  },
+  "tt8579674": {
+    "Title": "1917",
+    "Director": "Sam Mendes",
+    "Writer": "Sam Mendes, Krysty Wilson-Cairns",
+    "Type": "movie",
+    "Genre": "Drama, War",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYzkxZjg2NDQtMGVjMy00NWZkLTk0ZDEtZWE3NDYwYjAyMTg1XkEyXkFqcGc@._V1_QL75_UX380_CR0,20,380,562_.jpg",
+    "Language": "English, French, German"
+  },
+  "tt0435761": {
+    "Title": "Toy Story 3",
+    "Director": "Lee Unkrich",
+    "Writer": "John Lasseter, Andrew Stanton, Lee Unkrich",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTgxOTY4Mjc0MF5BMl5BanBnXkFtZTcwNTA4MDQyMw@@._V1_QL75_UY562_CR9,0,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt7286456": {
+    "Title": "Joker",
+    "Director": "Todd Phillips",
+    "Writer": "Todd Phillips, Scott Silver, Bob Kane",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNzY3OWQ5NDktNWQ2OC00ZjdlLThkMmItMDhhNDk3NTFiZGU4XkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, German"
+  },
+  "tt0114709": {
+    "Title": "Toy Story",
+    "Director": "John Lasseter",
+    "Writer": "John Lasseter, Pete Docter, Andrew Stanton",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Comedy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZTA3OWVjOWItNjE1NS00NzZiLWE1MjgtZDZhMWI1ZTlkNzYwXkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt1345836": {
+    "Title": "The Dark Knight Rises",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan, David S. Goyer",
+    "Type": "movie",
+    "Genre": "Crime, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Arabic"
+  },
+  "tt0119217": {
+    "Title": "Good Will Hunting",
+    "Director": "Gus Van Sant",
+    "Writer": "Matt Damon, Ben Affleck",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDdjZGQ5YzEtNTc2My00Mjc0LWFlMTctYzkwMzZlNzdiZWYzXkEyXkFqcGc@._V1_QL75_UX380_CR0,9,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt4154796": {
+    "Title": "Avengers: Endgame",
+    "Director": "Anthony Russo, Joe Russo",
+    "Writer": "Christopher Markus, Stephen McFeely, Stan Lee",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Japanese, Xhosa, German"
+  },
+  "tt0361748": {
+    "Title": "Inglourious Basterds",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino",
+    "Type": "movie",
+    "Genre": "Drama, War",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BODZhMWJlNjYtNDExNC00MTIzLTllM2ItOGQ2NGVjNDQ3MzkzXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, German, French, Italian"
+  },
+  "tt4633694": {
+    "Title": "Spider-Man: Into the Spider-Verse",
+    "Director": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+    "Writer": "Phil Lord, Rodney Rothman",
+    "Type": "movie",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt15239678": {
+    "Title": "Dune: Part Two",
+    "Director": "Denis Villeneuve",
+    "Writer": "Denis Villeneuve, Jon Spaihts, Frank Herbert",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, American Sign Language"
+  },
+  "tt4154756": {
+    "Title": "Avengers: Infinity War",
+    "Director": "Anthony Russo, Joe Russo",
+    "Writer": "Christopher Markus, Stephen McFeely, Stan Lee",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0209144": {
+    "Title": "Memento",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan, Jonathan Nolan",
+    "Type": "movie",
+    "Genre": "Mystery, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMGQ3Y2Q4NjktN2E4Ny00Y2Q2LTliZDUtZTNiNjRhY2I0NGIyXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0910970": {
+    "Title": "WALL·E",
+    "Director": "Andrew Stanton",
+    "Writer": "Andrew Stanton, Pete Docter, Jim Reardon",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Family",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt1853728": {
+    "Title": "Django Unchained",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino",
+    "Type": "movie",
+    "Genre": "Drama, Western",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, German, French, Italian"
+  },
+  "tt9362722": {
+    "Title": "Spider-Man: Across the Spider-Verse",
+    "Director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+    "Writer": "Phil Lord, Christopher Miller, Dave Callaham",
+    "Type": "movie",
+    "Genre": "Animation, Action, Adventure",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0482571": {
+    "Title": "The Prestige",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan, Christopher Priest",
+    "Type": "movie",
+    "Genre": "Drama, Mystery, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BM2Y0YmM5MWYtZTYzNi00ZjU5LTlmOGYtZDQ4ODQyMjAzNjQ2XkEyXkFqcGc@._V1_QL75_UX380_CR0,2,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0407887": {
+    "Title": "The Departed",
+    "Director": "Martin Scorsese",
+    "Writer": "William Monahan, Alan Mak, Felix Chong",
+    "Type": "movie",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTI1MTY2OTIxNV5BMl5BanBnXkFtZTYwNjQ4NjY3._V1_QL75_UY562_CR0,0,380,562_.jpg",
+    "Language": "English, Cantonese"
+  },
+  "tt0110357": {
+    "Title": "The Lion King",
+    "Director": "Roger Allers, Rob Minkoff",
+    "Writer": "Irene Mecchi, Jonathan Roberts, Linda Woolverton",
+    "Type": "movie",
+    "Genre": "Animation, Adventure, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BZGRiZDZhZjItM2M3ZC00Y2IyLTk3Y2MtMWY5YjliNDFkZTJlXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English, Swahili, Xhosa, Zulu"
+  },
+  "tt0109830": {
+    "Title": "Forrest Gump",
+    "Director": "Robert Zemeckis",
+    "Writer": "Winston Groom, Eric Roth",
+    "Type": "movie",
+    "Genre": "Drama, Romance",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_QL75_UY562_CR4,0,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0110912": {
+    "Title": "Pulp Fiction",
+    "Director": "Quentin Tarantino",
+    "Writer": "Quentin Tarantino, Roger Avary",
+    "Type": "movie",
+    "Genre": "Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_QL75_UY562_CR3,0,380,562_.jpg",
+    "Language": "English, Spanish, French"
+  },
+  "tt0108052": {
+    "Title": "Schindler's List",
+    "Director": "Steven Spielberg",
+    "Writer": "Thomas Keneally, Steven Zaillian",
+    "Type": "movie",
+    "Genre": "Biography, Drama, History",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Hebrew, German, Polish, Latin"
+  },
+  "tt0050083": {
+    "Title": "12 Angry Men",
+    "Director": "Sidney Lumet",
+    "Writer": "Reginald Rose",
+    "Type": "movie",
+    "Genre": "Crime, Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BYjE4NzdmOTYtYjc5Yi00YzBiLWEzNDEtNTgxZGQ2MWVkN2NiXkEyXkFqcGc@._V1_QL75_UX380_CR0,11,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0468569": {
+    "Title": "The Dark Knight",
+    "Director": "Christopher Nolan",
+    "Writer": "Jonathan Nolan, Christopher Nolan, David S. Goyer",
+    "Type": "movie",
+    "Genre": "Crime, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Mandarin"
+  },
+  "tt0111161": {
+    "Title": "The Shawshank Redemption",
+    "Director": "Frank Darabont",
+    "Writer": "Stephen King, Frank Darabont",
+    "Type": "movie",
+    "Genre": "Drama",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMDAyY2FhYjctNDc5OS00MDNlLThiMGUtY2UxYWVkNGY2ZjljXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0103064": {
+    "Title": "Terminator 2: Judgment Day",
+    "Director": "James Cameron",
+    "Writer": "James Cameron, William Wisher",
+    "Type": "movie",
+    "Genre": "Action, Adventure, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BNGMyMGNkMDUtMjc2Ni00NWFlLTgyODEtZTY2MzBiZTg0OWZiXkEyXkFqcGc@._V1_QL75_UX380_CR0,1,380,562_.jpg",
+    "Language": "English, Spanish"
+  },
+  "tt0120689": {
+    "Title": "The Green Mile",
+    "Director": "Frank Darabont",
+    "Writer": "Stephen King, Frank Darabont",
+    "Type": "movie",
+    "Genre": "Crime, Drama, Fantasy",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMTUxMzQyNjA5MF5BMl5BanBnXkFtZTYwOTU2NTY3._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, French"
+  },
+  "tt0133093": {
+    "Title": "The Matrix",
+    "Director": "Lana Wachowski, Lilly Wachowski",
+    "Writer": "Lilly Wachowski, Lana Wachowski",
+    "Type": "movie",
+    "Genre": "Action, Sci-Fi",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt0137523": {
+    "Title": "Fight Club",
+    "Director": "David Fincher",
+    "Writer": "Chuck Palahniuk, Jim Uhls",
+    "Type": "movie",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BOTgyOGQ1NDItNGU3Ny00MjU3LTg2YWEtNmEyYjBiMjI1Y2M5XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English"
+  },
+  "tt1375666": {
+    "Title": "Inception",
+    "Director": "Christopher Nolan",
+    "Writer": "Christopher Nolan",
+    "Type": "movie",
+    "Genre": "Adventure, Sci-Fi, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_QL75_UX380_CR0,0,380,562_.jpg",
+    "Language": "English, Japanese, French"
+  },
+  "tt0903747": {
+    "Title": "Breaking Bad",
+    "Director": "N/A",
+    "Writer": "Vince Gilligan",
+    "Type": "series",
+    "Genre": "Crime, Drama, Thriller",
+    "Poster": "https://m.media-amazon.com/images/M/MV5BMzU5ZGYzNmQtMTdhYy00OGRiLTg0NmQtYjVjNzliZTg1ZGE4XkEyXkFqcGc@._V1_QL75_UX380_CR0,4,380,562_.jpg",
+    "Language": "English, Spanish"
+  }
+}
