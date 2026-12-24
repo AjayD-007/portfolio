@@ -44,6 +44,7 @@ export function MicroNetExperiment() {
   
   const netRef = useRef<MicroNet | null>(null);
   const rafRef = useRef<number | null>(null);
+  const slowMoRunRef = useRef(0); // bumping this cancels the running slow-mo step
   
   const lossHistoryRef = useRef<number[]>([]);
   const epochRef = useRef<number>(0);
@@ -341,6 +342,8 @@ export function MicroNetExperiment() {
     const ctx = loopText.slice(idx, idx + net.contextWindow);
     const targetChar = loopText[idx + net.contextWindow];
     
+    const run = ++slowMoRunRef.current;
+
     // 1. FORWARD PASS
     setSlowMoState({ phase: 'forward', context: ctx, target: targetChar, prediction: '', lossVal: 0 });
     
@@ -358,7 +361,7 @@ export function MicroNetExperiment() {
     drawNetwork(false);
     
     await new Promise(resolve => setTimeout(resolve, 1500));
-    if (rafRef.current) return; // cancelled
+    if (slowMoRunRef.current !== run) return; // cancelled
     
     // 2. ERROR CALCULATION
     const targetIdx = net.charToIndex.get(targetChar) || 0;
@@ -366,7 +369,7 @@ export function MicroNetExperiment() {
     setSlowMoState(s => ({ ...s, phase: 'loss', prediction: predChar, lossVal }));
     
     await new Promise(resolve => setTimeout(resolve, 2000));
-    if (rafRef.current) return; // cancelled
+    if (slowMoRunRef.current !== run) return; // cancelled
     
     // 3. BACKWARD PASS
     setSlowMoState(s => ({ ...s, phase: 'backward' }));
@@ -385,10 +388,17 @@ export function MicroNetExperiment() {
     setLossHistory([...lossHistoryRef.current]);
     
     await new Promise(resolve => setTimeout(resolve, 2000));
+    if (slowMoRunRef.current !== run) return; // cancelled
     
-    // Clean up
+    clearSlowMo();
+  };
+
+  const clearSlowMo = () => {
+    const net = netRef.current;
+    if (!net) return;
+    slowMoRunRef.current++;
     setSlowMoState({ phase: 'idle', context: '', target: '', prediction: '', lossVal: 0 });
-    highlightActivations(ctx, Array(net.contextWindow * net.vocabSize).fill(0), Array(net.hiddenSize).fill(0), Array(net.vocabSize).fill(0)); 
+    highlightActivations(' '.repeat(net.contextWindow), Array(net.contextWindow * net.vocabSize).fill(0), Array(net.hiddenSize).fill(0), Array(net.vocabSize).fill(0));
     drawNetwork(false);
   };
 
@@ -435,6 +445,7 @@ export function MicroNetExperiment() {
       if (currentEpoch < 1000) {
         rafRef.current = requestAnimationFrame(loop);
       } else {
+        rafRef.current = null;
         setIsTraining(false);
         if (!hasTrained) seedPlayground();
         setHasTrained(true);
@@ -473,6 +484,7 @@ export function MicroNetExperiment() {
   useEffect(() => {
     return () => {
       if (rafRef.current) cancelAnimationFrame(rafRef.current);
+      slowMoRunRef.current++;
     };
   }, []);
   
@@ -557,12 +569,12 @@ export function MicroNetExperiment() {
               <Button
                 variant="primary"
                 size="sm"
-                onClick={startTraining}
-                disabled={isTraining || slowMoState.phase !== 'idle' || !netRef.current || text.trim() === ""}
+                onClick={isTraining ? stopTraining : startTraining}
+                disabled={slowMoState.phase !== 'idle' || !netRef.current || text.trim() === ""}
                 className="col-span-2 flex items-center justify-center gap-1.5"
               >
                 {isTraining ? (
-                  <><Loader2 className="w-4 h-4 animate-spin" /> Training (Epoch {epoch})</>
+                  <><Loader2 className="w-4 h-4 animate-spin" /> Stop (Epoch {epoch})</>
                 ) : (
                   <><Play className="w-4 h-4" /> Fast Train</>
                 )}
@@ -571,8 +583,8 @@ export function MicroNetExperiment() {
             <Button
                 variant="ghost"
                 size="sm"
-                onClick={runSlowMoStep}
-                disabled={isTraining || slowMoState.phase !== 'idle' || !netRef.current || text.trim() === ""}
+                onClick={slowMoState.phase !== 'idle' ? clearSlowMo : runSlowMoStep}
+                disabled={isTraining || !netRef.current || text.trim() === ""}
                 className="w-full flex items-center justify-center gap-1.5 border border-dashed border-neutral-300 dark:border-white/20"
               >
                 {slowMoState.phase !== 'idle' ? (

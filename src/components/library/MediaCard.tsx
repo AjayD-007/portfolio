@@ -20,7 +20,10 @@ export function MediaCard({
       ? <Tv className="w-16 h-16 text-[var(--text-muted)] opacity-50 relative z-10 drop-shadow-lg" />
       : <Film className="w-16 h-16 text-[var(--text-muted)] opacity-50 relative z-10 drop-shadow-lg" />;
       
-  const gradientColor = isBook ? "rgba(139,92,246,0.15)" : "rgba(6,182,212,0.15)";
+  // Full class names so Tailwind can see them at build time
+  const gradientClass = isBook
+    ? "bg-[radial-gradient(ellipse_at_center,_rgba(139,92,246,0.15)_0%,_transparent_70%)]"
+    : "bg-[radial-gradient(ellipse_at_center,_rgba(6,182,212,0.15)_0%,_transparent_70%)]";
   const subtitle = isBook ? (item as Book).author : (item as Movie).director;
   const badgeLabel = isBook ? item.genre : (item as Movie).type;
   
@@ -88,7 +91,7 @@ export function MediaCard({
           </div>
         ) : (
           <div className="w-full aspect-video rounded-xl overflow-hidden mb-6 relative bg-[var(--bg-surface-deep)] flex items-center justify-center border border-[var(--border-subtle)]">
-            <div className={`absolute inset-0 bg-[radial-gradient(ellipse_at_center,_${gradientColor}_0%,_transparent_70%)]`} />
+            <div className={`absolute inset-0 ${gradientClass}`} />
             {icon}
             {isWatchLater && (
               <div className="absolute top-2 right-2 bg-black/70 backdrop-blur-md px-2 py-1 rounded-md flex items-center gap-1 border border-white/10">

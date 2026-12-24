@@ -49,6 +49,7 @@ export default function LibraryManagePage() {
         body: JSON.stringify({
           imdbID,
           rating: 0,
+          status: "watch_later",
           review: "Added to Watchlist.",
           dateCompleted: new Date().toISOString().split("T")[0],
         }),

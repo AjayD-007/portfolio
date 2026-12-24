@@ -215,7 +215,7 @@ export function LibraryClient({ books, movies }: { books: Book[], movies: Movie[
                   className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all ${
                     statusFilter === status 
                       ? "bg-[var(--accent-primary)] text-black shadow-md" 
-                      : "text-[var(--text-muted)] hover:text-white"
+                      : "text-[var(--text-muted)] hover:text-[var(--text-main)]"
                   }`}
                 >
                   {status}

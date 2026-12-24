@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from 'next/dynamic';
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useTheme } from "next-themes";
 import { usePathname } from "next/navigation";
 
@@ -10,76 +10,86 @@ const Scene = dynamic(() => import('@/components/Three/Scene'), {
   ssr: false,
 });
 
-// A React 18 Strict Mode safe offscreen canvas wrapper
-function CustomOffscreenCanvas({ worker, ...props }: any) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const initialized = useRef(false);
+// Renders the scene in a worker. The canvas and worker are created together and
+// destroyed together, because a canvas can only be handed to a worker once.
+function OffscreenScene({ isDark, isHome }: { isDark: boolean; isHome: boolean }) {
+  const containerRef = useRef<HTMLDivElement>(null);
+  const workerRef = useRef<Worker | null>(null);
 
   useEffect(() => {
-    if (!worker || !canvasRef.current || initialized.current) return;
-    
-    try {
-      const canvas = canvasRef.current;
-      const offscreen = canvas.transferControlToOffscreen();
-      
-      worker.postMessage(
-        {
-          type: 'init',
-          payload: {
-            props,
-            drawingSurface: offscreen,
-            width: canvas.clientWidth,
-            height: canvas.clientHeight,
-            top: canvas.offsetTop,
-            left: canvas.offsetLeft,
-            devicePixelRatio: window.devicePixelRatio,
-          },
-        },
-        [offscreen]
-      );
-      
-      initialized.current = true;
-    } catch (e) {
-      console.error('[Main] Failed to transfer canvas:', e);
-    }
-  }, [worker, props]);
+    const container = containerRef.current;
+    if (!container) return;
 
-  useEffect(() => {
-    if (!worker || !initialized.current) return;
-    const handleResize = () => {
-      const canvas = canvasRef.current;
-      if (!canvas) return;
-      worker.postMessage({
-        type: 'resize',
+    const canvas = document.createElement('canvas');
+    canvas.style.cssText = 'position:relative;width:100%;height:100%;overflow:hidden;display:block';
+    container.appendChild(canvas);
+
+    const worker = new Worker(new URL('../../workers/scene-worker.tsx', import.meta.url), { type: 'module' });
+    worker.onerror = (err) => console.error('[Main] Worker onerror fired:', err.message);
+    worker.onmessageerror = (err) => console.error('[Main] Worker onmessageerror fired:', err);
+    workerRef.current = worker;
+
+    const size = () => ({
+      width: canvas.clientWidth,
+      height: canvas.clientHeight,
+      top: canvas.offsetTop,
+      left: canvas.offsetLeft,
+    });
+
+    const offscreen = canvas.transferControlToOffscreen();
+    worker.postMessage(
+      {
+        type: 'init',
         payload: {
-          width: canvas.clientWidth,
-          height: canvas.clientHeight,
-          top: canvas.offsetTop,
-          left: canvas.offsetLeft,
-        }
+          props: {
+            camera: { position: [0, 0, 5], fov: 45 },
+            dpr: [1, 1.5],
+            gl: { localClippingEnabled: true },
+          },
+          drawingSurface: offscreen,
+          ...size(),
+          // The worker reuses this on every resize, so apply the 1.5 cap here too
+          pixelRatio: Math.min(window.devicePixelRatio, 1.5),
+        },
+      },
+      [offscreen]
+    );
+
+    // Track scroll and send to worker (batched by rAF)
+    let frame = 0;
+    const onScroll = () => {
+      if (frame) return;
+      frame = window.requestAnimationFrame(() => {
+        frame = 0;
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        const progress = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+        worker.postMessage({ type: 'scene-state', scrollProgress: progress });
       });
     };
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
-  }, [worker]);
+    const onResize = () => worker.postMessage({ type: 'resize', payload: size() });
 
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onResize);
+    // One late resize fixes a 0x0 canvas if layout hadn't settled during init
+    const timer = setTimeout(onResize, 500);
+
+    return () => {
+      clearTimeout(timer);
+      window.cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onResize);
+      worker.terminate();
+      workerRef.current = null;
+      canvas.remove();
+    };
+  }, []);
+
+  // Send theme and route to the worker when they change
   useEffect(() => {
-    if (!worker || !initialized.current) return;
-    worker.postMessage({ type: 'props', payload: props });
-  }, [worker, props]);
+    workerRef.current?.postMessage({ type: 'scene-state', isDark, isHome });
+  }, [isDark, isHome]);
 
-  return (
-    <canvas
-      ref={canvasRef}
-      style={{
-        position: 'relative',
-        width: '100%',
-        height: '100%',
-        overflow: 'hidden',
-        display: 'block'
-      }}
-    />
-  );
+  return <div ref={containerRef} className="w-full h-full" />;
 }
 
 export default function SceneWrapper() {
@@ -91,76 +101,6 @@ export default function SceneWrapper() {
   const pathname = usePathname();
   const isHome = pathname === "/";
   
-  // Create worker only once
-  const worker = useMemo(() => {
-    if (typeof window !== 'undefined' && 'Worker' in window) {
-      console.log('[Main] Initializing Web Worker...');
-      const w = new Worker(new URL('../../workers/scene-worker.tsx', import.meta.url), { type: 'module' });
-      w.onerror = (err) => console.error('[Main] Worker onerror fired:', err.message);
-      w.onmessageerror = (err) => console.error('[Main] Worker onmessageerror fired:', err);
-      return w;
-    }
-    return null;
-  }, []);
-
-  // Feature detect OffscreenCanvas support
-  const isOffscreenSupported = useMemo(() => {
-    if (typeof HTMLCanvasElement === 'undefined') return false;
-    return 'transferControlToOffscreen' in HTMLCanvasElement.prototype;
-  }, []);
-
-  const maxScrollRef = useRef(1);
-
-  // Send state to worker when it changes
-  useEffect(() => {
-    if (worker) {
-      worker.postMessage({ type: 'scene-state', isDark, isHome });
-    }
-  }, [worker, isDark, isHome]);
-
-  // Force a resize event shortly after mount to ensure OffscreenCanvas gets correct dimensions
-  // (Fixes 0x0 canvas bugs if layout hasn't settled during init)
-  useEffect(() => {
-    if (worker && isOffscreenSupported) {
-      const timer = setTimeout(() => {
-        window.dispatchEvent(new Event('resize'));
-        console.log('[Main] Dispatched synthetic resize event');
-      }, 500);
-      return () => clearTimeout(timer);
-    }
-  }, [worker, isOffscreenSupported]);
-
-  // Track scroll and send to worker (throttled/batched by rAF)
-  useEffect(() => {
-    if (!worker) return;
-
-    let ticking = false;
-
-    const updateMaxScroll = () => {
-      maxScrollRef.current = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-    };
-
-    const onScroll = () => {
-      if (!ticking) {
-        window.requestAnimationFrame(() => {
-          const progress = Math.max(0, Math.min(1, window.scrollY / maxScrollRef.current));
-          worker.postMessage({ type: 'scene-state', scrollProgress: progress });
-          ticking = false;
-        });
-        ticking = true;
-      }
-    };
-
-    updateMaxScroll();
-    window.addEventListener('resize', updateMaxScroll);
-    window.addEventListener('scroll', onScroll, { passive: true });
-
-    return () => {
-      window.removeEventListener('resize', updateMaxScroll);
-      window.removeEventListener('scroll', onScroll);
-    };
-  }, [worker]);
-
   useEffect(() => {
     // Defer 3D loading until the browser is idle, with a small initial buffer.
     const timer = setTimeout(() => {
@@ -177,13 +117,8 @@ export default function SceneWrapper() {
 
   return (
     <div className="fixed inset-0 -z-10 pointer-events-none transition-opacity duration-1000 ease-in-out opacity-100" aria-hidden="true">
-      {worker && isOffscreenSupported ? (
-        <CustomOffscreenCanvas
-          worker={worker}
-          camera={{ position: [0, 0, 5], fov: 45 }}
-          dpr={[1, 1.5]}
-          gl={{ localClippingEnabled: true }}
-        />
+      {'transferControlToOffscreen' in HTMLCanvasElement.prototype ? (
+        <OffscreenScene isDark={isDark} isHome={isHome} />
       ) : (
         <Scene />
       )}

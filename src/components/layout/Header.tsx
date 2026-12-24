@@ -13,14 +13,21 @@ import { Text } from "@/components/ui/Typography";
 export function Header() {
   const pathname = usePathname();
   const [viewCount, setViewCount] = useState<number | null>(null);
+  const [viewsFailed, setViewsFailed] = useState(false);
 
   useEffect(() => {
     fetch('/api/views', { method: 'POST' })
-      .then((res) => res.json())
-      .then((data) => {
-        if (data.views) setViewCount(data.views);
+      // Rate limited: the count can still be read without recording a view
+      .then((res) => (res.status === 429 ? fetch('/api/views') : res))
+      .then((res) => {
+        if (!res.ok) throw new Error(`Views request failed: ${res.status}`);
+        return res.json();
       })
-      .catch((err) => console.error('Error fetching views:', err));
+      .then((data) => setViewCount(data.views))
+      .catch((err) => {
+        console.error('Error fetching views:', err);
+        setViewsFailed(true);
+      });
   }, []);
 
   const isImmersivePage = pathname === '/math/non-euclidean-world' || pathname === '/math/fractals' || pathname === '/math/equation-evolver' || pathname === '/math/llm/micronet';
@@ -64,7 +71,7 @@ export function Header() {
                 <Eye className="w-4 h-4 md:w-5 md:h-5" />
                 <span>{viewCount.toLocaleString()}</span>
               </div>
-            ) : (
+            ) : viewsFailed ? null : (
                <div
                 className="flex items-center gap-1.5 md:gap-2 text-xs md:text-sm font-medium bg-black/5 dark:bg-white/10 backdrop-blur-md px-2.5 md:px-4 py-1.5 md:py-3 rounded-full border border-black/10 dark:border-white/20 animate-pulse"
                 aria-hidden="true"

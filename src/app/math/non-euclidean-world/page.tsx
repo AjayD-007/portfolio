@@ -3,6 +3,8 @@
 import { Canvas } from "@react-three/fiber";
 import { NonEuclideanWorld } from "@/components/Three/NonEuclideanWorld";
 import { useEffect, useState, useRef, Suspense } from "react";
+import Link from "next/link";
+import { X } from "lucide-react";
 
 import { CORRIDOR } from "@/config/corridor";
 
@@ -57,6 +59,22 @@ export default function GeodesicPage() {
             <NonEuclideanWorld scrollDelta={scrollDelta} />
          </Suspense>
       </Canvas>
+
+      <div className="absolute top-4 right-4 flex items-center gap-2 text-white">
+        <Link
+          href="/math/non-euclidean-world/learn"
+          className="px-4 py-2 rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-xs font-bold uppercase tracking-wider hover:bg-black/80 transition-colors"
+        >
+          Learn how
+        </Link>
+        <Link
+          href="/math"
+          aria-label="Close"
+          className="p-2 rounded-full bg-black/60 backdrop-blur-md border border-white/20 hover:bg-black/80 transition-colors"
+        >
+          <X className="w-5 h-5" />
+        </Link>
+      </div>
     </div>
   );
 }

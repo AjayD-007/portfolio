@@ -9,6 +9,7 @@ import {
   type Individual,
   generatePopulation,
   evolveOneGeneration,
+  mseOnly,
 } from './genetics';
 
 // ── Worker state ─────────────────────────────────────────────
@@ -19,6 +20,8 @@ let isRunning = false;
 let isPaused = false;
 let mutationRate = 0.10;
 let data: DataPoint[] = [];
+let maxGenerations = 5000;
+let loopTimer: ReturnType<typeof setTimeout> | undefined;
 
 // Stagnation detection
 let lastBestMSE = Infinity;
@@ -35,7 +38,6 @@ let bestEverMSE = Infinity;
 let bestEverGeneration = 0;
 const EARLY_STOP_PATIENCE = 3000; // wait 3000 gens (approx 5-10s) before giving up
 
-const MAX_GENERATIONS = 20000;
 const CONVERGENCE_MSE = 0.01;
 const PROGRESS_INTERVAL = 80; // ms between progress posts
 
@@ -65,8 +67,11 @@ self.onmessage = (e: MessageEvent) => {
 function startEvolution(config: {
   populationSize: number;
   mutationRate: number;
+  maxGenerations: number;
   data: DataPoint[];
 }) {
+  clearTimeout(loopTimer); // never let a previous run's loop keep going
+  maxGenerations = config.maxGenerations;
   console.log('[EvolutionWorker] startEvolution called with config:', config);
   // Reset everything
   data = config.data;
@@ -102,7 +107,7 @@ function runLoop() {
   if (!isRunning) return;
 
   if (isPaused) {
-    setTimeout(runLoop, 100);
+    loopTimer = setTimeout(runLoop, 100);
     return;
   }
 
@@ -143,7 +148,8 @@ function runLoop() {
     generation++;
 
     // ── Track fitness ──
-    const bestMSE = population[0]?.fitness ?? 0;
+    // Raw error, without the size penalty that ranking uses
+    const bestMSE = mseOnly(population[0].tree, data);
     fitnessHistory.push(bestMSE);
     if (fitnessHistory.length > 150) fitnessHistory.shift();
 
@@ -165,7 +171,7 @@ function runLoop() {
     const gensWithoutImprovement = generation - bestEverGeneration;
 
     // ── Stopping conditions ──
-    const shouldStop = generation >= MAX_GENERATIONS
+    const shouldStop = generation >= maxGenerations
       || bestMSE <= CONVERGENCE_MSE
       || gensWithoutImprovement >= EARLY_STOP_PATIENCE;
 
@@ -176,13 +182,13 @@ function runLoop() {
       } else if (gensWithoutImprovement >= EARLY_STOP_PATIENCE) {
         reason = `Early stop: no improvement in ${EARLY_STOP_PATIENCE} generations (best: ${bestEverMSE.toFixed(5)})`;
       } else {
-        reason = `Hit max generations (${MAX_GENERATIONS})`;
+        reason = `Hit max generations (${maxGenerations})`;
       }
       console.log(`[EvolutionWorker] Stopped at gen ${generation}: ${reason}`);
       sendProgress(true); // isFinal = true
       self.postMessage({
         type: 'done',
-        converged: bestMSE <= CONVERGENCE_MSE || gensWithoutImprovement >= EARLY_STOP_PATIENCE,
+        converged: bestMSE <= CONVERGENCE_MSE,
       });
       isRunning = false;
       return;
@@ -193,7 +199,7 @@ function runLoop() {
   sendProgress();
 
   // Yield and continue
-  setTimeout(runLoop, 0);
+  loopTimer = setTimeout(runLoop, 0);
 }
 
 // ── Send progress to main thread ─────────────────────────────
@@ -239,7 +245,7 @@ function sendProgress(isFinal: boolean = false) {
   self.postMessage({
     type: 'progress',
     generation,
-    bestMSE: population[0]?.fitness ?? 0,
+    bestMSE: population[0] ? mseOnly(population[0].tree, data) : 0,
     bestEquation: bestEquationStr,
     topIndividuals,
     fitnessHistory: [...fitnessHistory],

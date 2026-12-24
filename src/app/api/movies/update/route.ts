@@ -22,15 +22,8 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Movie not found' }, { status: 404 });
     }
 
-    // Toggle the status
+    // Toggle the status; the rating is left as it was
     movies[index].status = status;
-    
-    // Adjust rating to match status
-    if (status === 'watched' && movies[index].rating === 0) {
-      movies[index].rating = 5;
-    } else if (status === 'watch_later') {
-      movies[index].rating = 0;
-    }
 
     await fs.writeFile(filePath, JSON.stringify(movies, null, 2), 'utf8');
 

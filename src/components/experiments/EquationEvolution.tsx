@@ -9,7 +9,8 @@ import {
 import { Card } from '@/components/ui/Card';
 import { Heading, Text } from '@/components/ui/Typography';
 import { Button } from '@/components/ui/Button';
-import { useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { useTheme } from 'next-themes';
 import { ExperimentLayout } from '@/components/layout/ExperimentLayout';
 import { ExperimentSidebar } from '@/components/layout/ExperimentSidebar';
 import {
@@ -22,23 +23,40 @@ import {
 // ── Constants ────────────────────────────────────────────────
 
 const CURVE_SAMPLE_COUNT = 300;
-const MAX_GENERATIONS = 20000;
 const CONVERGENCE_MSE = 0.01;
-const STATE_UPDATE_INTERVAL = 80; // ms
 
 // ── Color palette ────────────────────────────────────────────
 
-const COLORS = {
-  bg: 'var(--bg-surface)',
-  grid: 'rgba(255, 255, 255, 0.04)',
-  axis: 'rgba(255, 255, 255, 0.12)',
-  axisLabel: 'rgba(255, 255, 255, 0.30)',
+const SHARED_COLORS = {
   dataDot: '#06b6d4',
   dataDotGlow: 'rgba(6, 182, 212, 0.35)',
   bestCurve: '#d946ef',
   bestCurveEnd: '#06b6d4',
+};
+
+// Canvas can't read CSS variables, so each theme gets literal colours
+const DARK_COLORS = {
+  ...SHARED_COLORS,
+  bg: '#0a0a0a',
+  grid: 'rgba(255, 255, 255, 0.04)',
+  axis: 'rgba(255, 255, 255, 0.12)',
+  axisLabel: 'rgba(255, 255, 255, 0.30)',
   runnerUp: 'rgba(255, 255, 255, 0.10)',
+  runnerUpActive: 'rgba(255, 255, 255, 0.40)',
   scanline: 'rgba(255, 255, 255, 0.012)',
+  dotCenter: '#353535',
+};
+
+const LIGHT_COLORS = {
+  ...SHARED_COLORS,
+  bg: '#ffffff',
+  grid: 'rgba(0, 0, 0, 0.07)',
+  axis: 'rgba(0, 0, 0, 0.25)',
+  axisLabel: 'rgba(0, 0, 0, 0.55)',
+  runnerUp: 'rgba(0, 0, 0, 0.12)',
+  runnerUpActive: 'rgba(0, 0, 0, 0.40)',
+  scanline: 'rgba(0, 0, 0, 0.012)',
+  dotCenter: '#ffffff',
 };
 
 // ── Helpers ──────────────────────────────────────────────────
@@ -59,11 +77,13 @@ function formatMSE(val: number): string {
 export function EquationEvolution() {
   // ── State ──────────────────────────────────────────────────
 
-  const router = useRouter();
+  const { resolvedTheme } = useTheme();
+  const isDark = resolvedTheme !== 'light';
+  const isDarkRef = useRef(isDark);
   const [rawInput, setRawInput] = useState(() => dataToCSV(generateNoisyQuadratic(30)));
   const [populationSize, setPopulationSize] = useState(500);
-  const [maxGenerations, setMaxGenerations] = useState(200);
-  const [mutationRate, setMutationRate] = useState(0.10);
+  const [maxGenerations, setMaxGenerations] = useState(5000);
+  const [mutationRate] = useState(0.10);
   const [isEvolving, setIsEvolving] = useState(false);
   const [isPaused, setIsPaused] = useState(false);
   const [generation, setGeneration] = useState(0);
@@ -125,7 +145,7 @@ export function EquationEvolution() {
       yMin: yMin - yPad,
       yMax: yMax + yPad,
     };
-  }, [parsedData]);
+  }, [parsedData, isExtrapolating]);
 
   // ── Canvas drawing ─────────────────────────────────────────
 
@@ -156,23 +176,24 @@ export function EquationEvolution() {
     const ch = rect.height;
 
     const { xMin, xMax, yMin, yMax } = range;
+    const colors = isDarkRef.current ? DARK_COLORS : LIGHT_COLORS;
 
     // Coordinate transforms
     const toCanvasX = (x: number) => ((x - xMin) / (xMax - xMin)) * cw;
     const toCanvasY = (y: number) => ch - ((y - yMin) / (yMax - yMin)) * ch;
 
     // ── Clear ──
-    ctx.fillStyle = COLORS.bg;
+    ctx.fillStyle = colors.bg;
     ctx.fillRect(0, 0, cw, ch);
 
     // ── Scanlines ──
     for (let y = 0; y < ch; y += 3) {
-      ctx.fillStyle = COLORS.scanline;
+      ctx.fillStyle = colors.scanline;
       ctx.fillRect(0, y, cw, 1);
     }
 
     // ── Grid lines ──
-    ctx.strokeStyle = COLORS.grid;
+    ctx.strokeStyle = colors.grid;
     ctx.lineWidth = 0.5;
     const xStep = niceStep(xMax - xMin);
     const yStep = niceStep(yMax - yMin);
@@ -193,7 +214,7 @@ export function EquationEvolution() {
     }
 
     // ── Axes ──
-    ctx.strokeStyle = COLORS.axis;
+    ctx.strokeStyle = colors.axis;
     ctx.lineWidth = 1;
     if (xMin <= 0 && xMax >= 0) {
       const cx = toCanvasX(0);
@@ -211,7 +232,7 @@ export function EquationEvolution() {
     }
 
     // ── Axis labels ──
-    ctx.fillStyle = COLORS.axisLabel;
+    ctx.fillStyle = colors.axisLabel;
     ctx.font = '10px ui-monospace, monospace';
     ctx.textAlign = 'center';
     for (let x = Math.ceil(xMin / xStep) * xStep; x <= xMax; x += xStep) {
@@ -229,7 +250,7 @@ export function EquationEvolution() {
     // ── Runner-up curves (top 2-6) ──
     if (population.length > 1) {
       // Flash runner-ups brighter if adapting
-      ctx.strokeStyle = adapting ? 'rgba(255, 255, 255, 0.40)' : COLORS.runnerUp;
+      ctx.strokeStyle = adapting ? colors.runnerUpActive : colors.runnerUp;
       ctx.lineWidth = adapting ? 2 : 1;
       const runnerCount = Math.min(5, population.length - 1);
       for (let r = 1; r <= runnerCount; r++) {
@@ -242,13 +263,13 @@ export function EquationEvolution() {
     if (population.length > 0) {
       const best = population[0];
       const grad = ctx.createLinearGradient(0, 0, cw, 0);
-      grad.addColorStop(0, COLORS.bestCurve);
-      grad.addColorStop(1, COLORS.bestCurveEnd);
+      grad.addColorStop(0, colors.bestCurve);
+      grad.addColorStop(1, colors.bestCurveEnd);
 
       // Convergence flash: briefly widen + brighten the curve
       const extraWidth = flash > 0 ? flash * 4 : 0;
       if (flash > 0) {
-        ctx.shadowColor = COLORS.bestCurveEnd;
+        ctx.shadowColor = colors.bestCurveEnd;
         ctx.shadowBlur = flash * 20;
       }
 
@@ -274,7 +295,7 @@ export function EquationEvolution() {
 
       // Glow
       const glowGrad = ctx.createRadialGradient(cx, cy, 0, cx, cy, 12);
-      glowGrad.addColorStop(0, COLORS.dataDotGlow);
+      glowGrad.addColorStop(0, colors.dataDotGlow);
       glowGrad.addColorStop(1, 'transparent');
       ctx.fillStyle = glowGrad;
       ctx.fillRect(cx - 12, cy - 12, 24, 24);
@@ -282,13 +303,13 @@ export function EquationEvolution() {
       // Dot
       ctx.beginPath();
       ctx.arc(cx, cy, 3.5, 0, Math.PI * 2);
-      ctx.fillStyle = COLORS.dataDot;
+      ctx.fillStyle = colors.dataDot;
       ctx.fill();
 
       // Inner highlight
       ctx.beginPath();
       ctx.arc(cx, cy, 1.5, 0, Math.PI * 2);
-      ctx.fillStyle = '#353535';
+      ctx.fillStyle = colors.dotCenter;
       ctx.fill();
     }
   }, []);
@@ -391,8 +412,9 @@ export function EquationEvolution() {
   // Redraw when parsedData/dataRange change (worker messages will draw too, 
   // but we need this for when the worker isn't running)
   useEffect(() => {
+    isDarkRef.current = isDark;
     drawCanvas(populationRef.current, parsedData, dataRange, 0, false);
-  }, [parsedData, dataRange, drawCanvas]);
+  }, [parsedData, dataRange, drawCanvas, isDark]);
 
   // ── Evolution controls ─────────────────────────────────────
 
@@ -412,6 +434,7 @@ export function EquationEvolution() {
     isEvolvingRef.current = true;
     setIsPaused(false);
     setHistoryMilestones([]);
+    setSimplificationSteps([]);
 
     // Tell the worker to start
     workerRef.current.postMessage({
@@ -447,10 +470,14 @@ export function EquationEvolution() {
   const resetAll = useCallback(() => {
     stopEvolution();
     populationRef.current = [];
+    generationRef.current = 0;
+    fitnessHistoryRef.current = [];
     setGeneration(0);
     setBestFitness(0);
     setBestEquation('');
     setFitnessHistory([]);
+    setHistoryMilestones([]);
+    setSimplificationSteps([]);
     setConverged(false);
     setIsAdapting(false);
     drawCanvas([], parsedData, dataRange, 0, false);
@@ -600,6 +627,13 @@ export function EquationEvolution() {
             </div>
           </section>
 
+          <Link
+            href="/math/equation-evolver/learn"
+            className="block text-xs font-semibold underline underline-offset-4 text-[var(--text-main)]"
+          >
+            How does this work? →
+          </Link>
+
           {/* Data Input */}
           <section className="space-y-3">
             <Text variant="label" className="border-b border-neutral-300 dark:border-white/10 pb-2 flex items-center gap-2">
@@ -697,7 +731,7 @@ export function EquationEvolution() {
                 <Text variant="muted" className="!text-[10px] uppercase font-bold">Pop Size</Text>
                 <input
                   type="number"
-                  min={10} max={200}
+                  min={10} max={1000}
                   value={populationSize}
                   onChange={e => setPopulationSize(Number(e.target.value))}
                   disabled={isEvolving}
@@ -708,7 +742,7 @@ export function EquationEvolution() {
                 <Text variant="muted" className="!text-[10px] uppercase font-bold">Max Gen</Text>
                 <input
                   type="number"
-                  min={10} max={1000}
+                  min={10} max={20000}
                   value={maxGenerations}
                   onChange={e => setMaxGenerations(Number(e.target.value))}
                   disabled={isEvolving}
@@ -734,17 +768,7 @@ export function EquationEvolution() {
                   <Button
                     variant="secondary"
                     size="sm"
-                    onClick={() => {
-                      setIsEvolving(false);
-                      setIsPaused(false);
-                      setConverged(false);
-                      setBestEquation('');
-                      setBestFitness(0);
-                      setGeneration(0);
-                      setFitnessHistory([]);
-                      setHistoryMilestones([]);
-                      setSimplificationSteps([]);
-                    }}
+                    onClick={resetAll}
                     className="flex items-center justify-center gap-2 font-bold py-3 border border-neutral-300 dark:border-white/20"
                   >
                     <RotateCcw className="w-4 h-4" /> Reset
@@ -756,7 +780,7 @@ export function EquationEvolution() {
                     <Button
                       variant={isPaused ? "primary" : "secondary"}
                       size="sm"
-                      onClick={() => setIsPaused(!isPaused)}
+                      onClick={togglePause}
                       className={`flex items-center justify-center gap-2 font-bold py-3 border ${
                         isPaused ? "border-transparent bg-amber-500 hover:bg-amber-600 text-white" : "border-neutral-300 dark:border-white/20"
                       }`}
@@ -779,7 +803,7 @@ export function EquationEvolution() {
                     <Button
                       variant="secondary"
                       size="sm"
-                      onClick={() => setIsEvolving(false)}
+                      onClick={stopEvolution}
                       className="flex items-center justify-center gap-2 font-bold py-3 border border-red-500/30 hover:bg-red-500/10 text-red-500"
                     >
                       <Square className="w-4 h-4" /> Stop
@@ -834,7 +858,7 @@ export function EquationEvolution() {
       >
         <canvas
           ref={canvasRef}
-          className="absolute inset-0 w-full h-full mix-blend-screen opacity-90 dark:opacity-100"
+          className="absolute inset-0 w-full h-full"
         />
 
         {/* Status badges */}

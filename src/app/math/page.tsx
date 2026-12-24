@@ -31,7 +31,7 @@ const EXPERIMENTS = [
   {
     title: "Fractal Explorer",
     href: "/math/fractals?q=mandelbrot",
-    description: "GPU-accelerated Mandelbrot set rendered entirely in a GLSL fragment shader with smooth escape-time coloring, 4x RGSS anti-aliasing, zoom, and pan.",
+    description: "GPU-accelerated Mandelbrot set rendered entirely in a GLSL fragment shader with smooth escape-time coloring, zoom, and pan.",
     tags: ["GLSL", "Fractals"],
     icon: Sparkles,
     bgClass: "bg-[radial-gradient(ellipse_at_center,_rgba(255,255,255,0.1)_0%,_transparent_70%)]",
