@@ -8,6 +8,8 @@ import { FadingStationaryProps } from "./Stationary";
 import { HollowLeftWall } from "./Walls";
 import { crownShape, baseboardShape } from "./Shapes";
 import { Painting } from "./Painting";
+import { carpetBorder } from "./carpetBorder";
+import { cornerShade } from "./cornerShade";
 
 export function NonEuclideanWorld({ scrollDelta }: { scrollDelta: number }) {
   const currentOffset = useRef(0);
@@ -86,7 +88,7 @@ export function NonEuclideanWorld({ scrollDelta }: { scrollDelta: number }) {
         {/* Extended Back Wall (4x Width) */}
         <mesh position={[W * 1.5, H/2, -L]}>
           <planeGeometry args={[W * 4, H]} />
-          <meshStandardMaterial {...plaster} roughness={1.5} normalScale={new THREE.Vector2(1.5, 1.5)} />
+          <meshStandardMaterial {...plaster} roughness={1.5} normalScale={new THREE.Vector2(1.5, 1.5)} {...cornerShade} />
         </mesh>
         
         {/* Extended Back Wall Crown Molding */}
@@ -104,18 +106,18 @@ export function NonEuclideanWorld({ scrollDelta }: { scrollDelta: number }) {
         {/* Turn Floor */}
         <mesh position={[W * 2, 0, -(L - 2)]} rotation={[-Math.PI / 2, 0, 0]}>
           <planeGeometry args={[W * 3, 4]} />
-          <meshStandardMaterial {...floorTex} />
+          <meshStandardMaterial {...floorTex} {...carpetBorder} />
         </mesh>
         {/* Turn Ceiling */}
         <mesh position={[W * 2, H, -(L - 2)]} rotation={[Math.PI / 2, 0, 0]}>
           <planeGeometry args={[W * 3, 4]} />
-          <meshStandardMaterial color={CORRIDOR.colors.ceiling} roughness={1} />
+          <meshStandardMaterial color={CORRIDOR.colors.ceilingPlane} roughness={1} {...cornerShade} />
         </mesh>
 
         {/* Turn Front Wall (facing camera) */}
         <mesh position={[W * 2, H/2, -nearWallLength]}>
             <planeGeometry args={[W * 3, H]} />
-            <meshStandardMaterial {...plaster} roughness={1.5} normalScale={new THREE.Vector2(1.5, 1.5)} />
+            <meshStandardMaterial {...plaster} roughness={1.5} normalScale={new THREE.Vector2(1.5, 1.5)} {...cornerShade} />
         </mesh>
         {/* Turn Front Wall Crown Molding */}
         <mesh position={[W * 3.5, H, -nearWallLength]} rotation={[0, -Math.PI/2, 0]}>
@@ -131,7 +133,7 @@ export function NonEuclideanWorld({ scrollDelta }: { scrollDelta: number }) {
         {/* Turn Rightmost Wall */}
         <mesh position={[W * 3.5, H/2, -(L - 2)]} rotation={[0, -Math.PI/2, 0]}>
             <planeGeometry args={[4, H]} />
-            <meshStandardMaterial {...plaster} roughness={1.5} normalScale={new THREE.Vector2(1.5, 1.5)} />
+            <meshStandardMaterial {...plaster} roughness={1.5} normalScale={new THREE.Vector2(1.5, 1.5)} {...cornerShade} />
         </mesh>
         {/* Turn Rightmost Crown Molding */}
         <mesh position={[W * 3.5, H, -L]}>
@@ -144,26 +146,28 @@ export function NonEuclideanWorld({ scrollDelta }: { scrollDelta: number }) {
           <meshStandardMaterial {...plaster} color={CORRIDOR.colors.ceiling} roughness={0.7} />
         </mesh>
 
-        {/* Diagonal Streetlight from right corner */}
+        {/* Warm light hidden around the corner: the way out. It sits past the
+            opening and spills across to the left wall */}
         <spotLight 
            ref={spotLightRef}
-           position={[W/2 + 2.5, H + 4.2, -(L - 1.5)]} 
-           intensity={300} 
-           angle={Math.PI / 8} 
+           position={[W/2 + 2.6, 2.6, -(L - 2)]} 
+           intensity={220} 
+           angle={Math.PI / 4.5} 
            penumbra={1} 
-           distance={20} 
+           distance={14} 
            decay={2} 
-           color="#ffff" 
+           color="#ff8a3a" 
         />
-        <object3D ref={targetRef} position={[W/4, 0, -(L - 0.5)]} />
+        <object3D ref={targetRef} position={[-W/2, 0.6, -(L - 2)]} />
+        <pointLight position={[W/2 + 0.9, 2.4, -(L - 2)]} intensity={22} distance={11} decay={2} color="#ff8a3a" />
         
         <mesh position={[0, 0, -L/2]} rotation={[-Math.PI / 2, 0, 0]}>
           <planeGeometry args={[W, L]} />
-          <meshStandardMaterial {...floorTex} />
+          <meshStandardMaterial {...floorTex} {...carpetBorder} />
         </mesh>
         <mesh position={[0, H, -L/2]} rotation={[Math.PI / 2, 0, 0]}>
           <planeGeometry args={[W, L]} />
-          <meshStandardMaterial color={CORRIDOR.colors.ceiling} roughness={1} />
+          <meshStandardMaterial color={CORRIDOR.colors.ceilingPlane} roughness={1} {...cornerShade} />
         </mesh>
         
         <HollowLeftWall plaster={plaster} wood={wood} />
@@ -172,7 +176,7 @@ export function NonEuclideanWorld({ scrollDelta }: { scrollDelta: number }) {
         {/* Near panel: local Z=0 to -nearWallLength */}
         <mesh position={[W/2 + 0.01, H/2, -nearWallLength/2]} rotation={[0, -Math.PI / 2, 0]}>
             <planeGeometry args={[nearWallLength, H]} />
-            <meshStandardMaterial {...plaster} roughness={1.5} normalScale={new THREE.Vector2(1.5, 1.5)} polygonOffset polygonOffsetFactor={-1} polygonOffsetUnits={-1} />
+            <meshStandardMaterial {...plaster} roughness={1.5} normalScale={new THREE.Vector2(1.5, 1.5)} {...cornerShade} polygonOffset polygonOffsetFactor={-1} polygonOffsetUnits={-1} />
         </mesh>
 
         {/* Static Right wall Crown Molding — always there (non-fading, requested) */}

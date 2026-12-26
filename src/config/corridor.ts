@@ -26,18 +26,19 @@ export const CORRIDOR = {
   
   colors: {
     floor: "#7a1a2a",      // Rich medium ruby red (brighter than black, deep enough for shadows)
-    ceiling: "#e8e5d1",    // Warm off-white ceiling
+    ceiling: "#e8e5d1",    // Mouldings (tints the plaster texture)
+    ceilingPlane: "#d6cbb2", // Flat ceiling, matched to the look of the plaster walls
     sideWalls: "#c2b8a3",  // Moodier, darker beige wallpaper
     backWall: "#5e5242",   // Distinct shadowy taupe back wall (stands out slightly more)
     doorFrame: "#ffffff",  // Stark white frames
     door: "#331c0b",       // Very dark polished wood
-    ambientLight: "#ffffff",
-    ceilingLight: "#fff0dd",// Fluorescent/warm ceiling light emission
+    ambientLight: "#c3cfe6",  // Cool, so the warm light at the turn stands out
+    ceilingLight: "#dde7fa",// Cold fluorescent tube
   },
 
   lights: {
-    ambientIntensity: 0.6, // Darker ambience allows the ceiling lights to cast dramatic falloff
-    ceilingIntensity: 5, 
+    ambientIntensity: 0.8, // The ambient colour is darker than white, so this stays dim
+    ceilingIntensity: 22, 
     ceilingDistance: 25,
   }
 };

@@ -5,12 +5,15 @@ import { CORRIDOR } from "@/config/corridor";
 import { HollowLeftWall } from "./Walls";
 import { RecessedDoorAssembly } from "./Door";
 import { Painting } from "./Painting";
+import { carpetBorder } from "./carpetBorder";
+import { cornerShade } from "./cornerShade";
+import { CeilingLamp } from "./CeilingLamp";
 import { rightCrownShape, rightBaseboardShape } from "./Shapes";
 
 export function MovingSegment({ index, currentOffset, numSegments, plaster, floorTex, wood, paintingTexture, clipPlane }: any) {
   const groupRef = useRef<THREE.Group>(null);
   const ceiliMatRef = useRef<THREE.MeshStandardMaterial>(null);
-  const pointLightRef = useRef<THREE.PointLight>(null);
+  const lampRef = useRef<THREE.SpotLight>(null);
   const { L, W, H } = CORRIDOR.geometry;
 
   const cycleIndex = (index - 1 + numSegments) % numSegments;
@@ -19,7 +22,7 @@ export function MovingSegment({ index, currentOffset, numSegments, plaster, floo
     if (cycleIndex === 1) {
        let t = state.clock.elapsedTime;
        let flicker = 0.8 + 0.2 * (Math.sin(t * 10) * Math.sin(t * 3.3) * Math.cos(t * 17));
-       if (pointLightRef.current) pointLightRef.current.intensity = CORRIDOR.lights.ceilingIntensity * flicker;
+       if (lampRef.current) lampRef.current.intensity = CORRIDOR.lights.ceilingIntensity * flicker;
        if (ceiliMatRef.current) ceiliMatRef.current.emissiveIntensity = 3 * flicker;
     }
     if (groupRef.current) {
@@ -35,12 +38,12 @@ export function MovingSegment({ index, currentOffset, numSegments, plaster, floo
     <group ref={groupRef}>
       <mesh position={[0, 0, -L/2]} rotation={[-Math.PI / 2, 0, 0]}>
         <planeGeometry args={[W, L]} />
-        <meshStandardMaterial {...floorTex} />
+        <meshStandardMaterial {...floorTex} {...carpetBorder} />
       </mesh>
       
       <mesh position={[0, H, -L/2]} rotation={[Math.PI / 2, 0, 0]}>
         <planeGeometry args={[W, L]} />
-        <meshStandardMaterial color={CORRIDOR.colors.ceiling} roughness={1} />
+        <meshStandardMaterial color={CORRIDOR.colors.ceilingPlane} roughness={1} {...cornerShade} />
       </mesh>
       
       <HollowLeftWall plaster={plaster} wood={wood} />
@@ -60,13 +63,7 @@ export function MovingSegment({ index, currentOffset, numSegments, plaster, floo
       <RecessedDoorAssembly wood={wood} cycleIndex={cycleIndex} />
       <Painting cycleIndex={cycleIndex} paintingTexture={paintingTexture} />
 
-      <group position={[0, H - 0.05, -L/2]}>
-         <mesh position={[0, 0, 0]}>
-            <boxGeometry args={[1.5, 0.1, 0.4]} />
-            <meshStandardMaterial ref={ceiliMatRef} color="#ffffff" emissive={CORRIDOR.colors.ceilingLight} emissiveIntensity={3} />
-         </mesh>
-         <pointLight ref={pointLightRef} position={[0, -0.2, 0]} distance={CORRIDOR.lights.ceilingDistance} intensity={CORRIDOR.lights.ceilingIntensity} color={CORRIDOR.colors.ceilingLight} />
-      </group>
+      <CeilingLamp lightRef={lampRef} materialRef={ceiliMatRef} intensity={CORRIDOR.lights.ceilingIntensity} />
     </group>
   );
 }
@@ -83,6 +80,7 @@ function SolidRightWall({ plaster, color, H, W, L, rightCrownShape, rightBaseboa
            roughness={1.5} 
            normalScale={new THREE.Vector2(1.5, 1.5)} 
            clippingPlanes={clippingPlanes}
+           {...cornerShade}
          />
       </mesh>
       <mesh position={[W/2, 0, -L]}>

@@ -4,12 +4,13 @@ import * as THREE from "three";
 import { CORRIDOR } from "@/config/corridor";
 import { RecessedDoorAssembly } from "./Door";
 import { Painting } from "./Painting";
+import { CeilingLamp } from "./CeilingLamp";
 
 export function FadingStationaryProps({ currentOffset, numSegments, wood, paintingTexture, plaster }: any) {
   const { L, H } = CORRIDOR.geometry;
   const nearWallLength = L - 4;
   const ceiliMatRef = useRef<THREE.MeshStandardMaterial>(null);
-  const pointLightRef = useRef<THREE.PointLight>(null);
+  const lampRef = useRef<THREE.SpotLight>(null);
   const propsGroupRef = useRef<THREE.Group>(null);
   const textRef = useRef<any>(null);
 
@@ -28,7 +29,9 @@ export function FadingStationaryProps({ currentOffset, numSegments, wood, painti
         propsGroupRef.current.traverse((child: any) => {
             if (child.isMesh && child.material) {
                 child.material.transparent = true;
-                child.material.opacity = opacity;
+                // Keep see-through parts (the door shadow) see-through
+                child.material.userData.baseOpacity ??= child.material.opacity;
+                child.material.opacity = opacity * child.material.userData.baseOpacity;
                 child.material.depthWrite = opacity > 0.1; 
             }
         });
@@ -51,7 +54,7 @@ export function FadingStationaryProps({ currentOffset, numSegments, wood, painti
             let t = state.clock.elapsedTime;
             flicker = 0.8 + 0.2 * (Math.sin(t * 10) * Math.sin(t * 3.3) * Math.cos(t * 17));
         }
-        if (pointLightRef.current) pointLightRef.current.intensity = opacity * CORRIDOR.lights.ceilingIntensity * flicker; 
+        if (lampRef.current) lampRef.current.intensity = opacity * CORRIDOR.lights.ceilingIntensity * flicker; 
         if (ceiliMatRef.current) ceiliMatRef.current.emissiveIntensity = 3 * flicker;
     }
   });
@@ -69,13 +72,7 @@ export function FadingStationaryProps({ currentOffset, numSegments, wood, painti
          </mesh>
       </group>
 
-      <group position={[0, H - 0.05, -L/2]}>
-         <mesh position={[0, 0, 0]}>
-            <boxGeometry args={[1.5, 0.1, 0.4]} />
-            <meshStandardMaterial ref={ceiliMatRef} transparent color="#ffffff" emissive={CORRIDOR.colors.ceilingLight} emissiveIntensity={3} />
-         </mesh>
-         <pointLight ref={pointLightRef} position={[0, -0.2, 0]} distance={CORRIDOR.lights.ceilingDistance} intensity={0} color={CORRIDOR.colors.ceilingLight} />
-      </group>
+      <CeilingLamp lightRef={lampRef} materialRef={ceiliMatRef} intensity={0} transparent />
     </group>
   );
 }
